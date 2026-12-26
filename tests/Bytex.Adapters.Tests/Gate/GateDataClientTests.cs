@@ -484,6 +484,35 @@ public sealed class GateDataClientTests
         Assert.Equal(0.0031m, bar.Volume.Value);
     }
 
+    [Fact]
+    public async Task A_closed_delivery_candle_has_the_trades_the_socket_left_out_of_it()
+    {
+        // Recorded on BTC_USDT_20270108, minute 1798287180. Two trades: 2 contracts at 49285, then 3 at 49275.1
+        // 0.9 s before the end. The last row the socket sent for it has the first one only.
+        await using Rig rig = await ConnectAsync(GateProductType.Delivery);
+        rig.Server.Handler = new Routes().On("GET", "/api/v4/delivery/usdt/candlesticks", """
+            [{"t":1798287180,"o":"49285","v":5,"h":"49285","c":"49275.1","l":"49275.1"}]
+            """).Handle;
+        CandleSeries candleSeries = new(MarketKey.Parse("bx-market:v2/GATE/BTC_USDT_20261009"), _oneMinute, CandleOrigin.Provider);
+        await Client(rig).SubscribeAsync(Commands.Bars(candleSeries), CancellationToken.None);
+        await rig.Session.ReceiveTextAsync();
+
+        await rig.Session.SendTextAsync("""
+            {"time":1798287202,"time_ms":1798287202000,"channel":"futures.candlesticks","event":"update","result":[{"t":1798287180,"v":2,"c":"49285","h":"49285","l":"49285","o":"49285","n":"1m_BTC_USDT_20261009"}]}
+            """);
+        await rig.Session.SendTextAsync("""
+            {"time":1798287242,"time_ms":1798287242000,"channel":"futures.candlesticks","event":"update","result":[{"t":1798287180,"v":2,"c":"49285","h":"49285","l":"49285","o":"49285","n":"1m_BTC_USDT_20261009"},{"t":1798287240,"v":0,"c":"49285","h":"49285","l":"49285","o":"49285","n":"1m_BTC_USDT_20261009"}]}
+            """);
+
+        Bar bar = Assert.IsType<Bar>(await rig.Sink.NextDataAsync());
+        Assert.Equal(UnixNanos.FromSeconds(1798287180 + 60), bar.EventTime);
+        Assert.Equal(49275.1m, bar.Close.Value);
+        Assert.Equal(49275.1m, bar.Low.Value);
+
+        // 5 contracts of 0.0001 BTC.
+        Assert.Equal(0.0005m, bar.Volume.Value);
+    }
+
     // ----- REST requests over the data client -----
 
     [Fact]
