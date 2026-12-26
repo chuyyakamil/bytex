@@ -345,6 +345,42 @@ public sealed class GateHistoryTests
         }
     }
 
+    [Fact]
+    public async Task A_candle_opening_on_a_page_boundary_keeps_its_trades()
+    {
+        // Measured on BTC_USDT: a candle that opens at `to` comes back flat with v=0, and whole once `to` is a second later.
+        await using LoopbackServer server = new(new Routes()
+            .On("GET", "/api/v4/futures/usdt/candlesticks", r =>
+            {
+                long from = long.Parse(r.Query("from")!, CultureInfo.InvariantCulture);
+                long to = long.Parse(r.Query("to")!, CultureInfo.InvariantCulture);
+                IEnumerable<string> rows = Enumerable.Range(0, 5000)
+                    .Select(i => FirstOpen + ((i - 5) * Minute))
+                    .Where(t => t >= from && t <= to)
+                    .Select(t => t == to
+                        ? $$"""{"t":{{t}},"o":"84000","h":"84000","l":"84000","c":"84000","v":0,"sum":"0"}"""
+                        : $$"""{"t":{{t}},"o":"84000","h":"84020","l":"83990","c":"84010","v":100,"sum":"840"}""");
+                return StubResponse.Json($"[{string.Join(',', rows)}]");
+            })
+            .Handle);
+
+        using GateHttp http = new(new GateDataClientConfig { ProductType = GateProductType.Futures, BaseUrlHttp = server.HttpBase });
+        Instrument instrument = Derivative();
+        IReadOnlyList<Bar> bars = await GateHistory.FetchBarsAsync(
+            http,
+            instrument,
+            CandleSeriesFor(instrument),
+            UnixNanos.FromSeconds(FirstOpen),
+            UnixNanos.FromSeconds(FirstOpen + (3000 * Minute)),
+            null,
+            UnixNanos.FromSeconds(FirstOpen + (4000 * Minute)),
+            CancellationToken.None);
+
+        Assert.Equal(3002, bars.Count);
+        Assert.Empty(bars.Where(b => b.Volume.Value == 0m).Select(b => b.EventTime));
+        Assert.All(bars, b => Assert.Equal(84010m, b.Close.Value));
+    }
+
     // ----- delivery -----
 
     [Fact]
@@ -374,6 +410,38 @@ public sealed class GateHistoryTests
         Assert.Equal(83860.9m, bars[0].Close.Value);
         Assert.Equal(0.004m, bars[0].Volume.Value);
         Assert.Equal(0m, bars[^1].Volume.Value);
+    }
+
+    [Fact]
+    public async Task A_closed_delivery_candle_is_whole_when_the_window_ends_inside_it()
+    {
+        // Recorded from BTC_USDT_20270625, the 8h candle that opened 2026-12-24T08:00:00Z.
+        const long Open = 1798099200;
+        const long EightHours = 8 * 3600;
+        await using LoopbackServer server = new(new Routes()
+            .On("GET", "/api/v4/delivery/usdt/candlesticks", r =>
+                StubResponse.Json(long.Parse(r.Query("to")!, CultureInfo.InvariantCulture) < Open + EightHours - 1
+                    ? """[{"t":1798099200,"o":"45813.1","v":577,"h":"48427.6","c":"48322.8","l":"45813.1"}]"""
+                    : """[{"t":1798099200,"o":"45813.1","v":1188,"h":"49014.5","c":"49014.5","l":"45813.1"}]"""))
+            .Handle);
+
+        using GateHttp http = new(new GateDataClientConfig { ProductType = GateProductType.Delivery, BaseUrlHttp = server.HttpBase });
+        Instrument instrument = Derivative("BTC_USDT_20270625");
+        IReadOnlyList<Bar> bars = await GateHistory.FetchBarsAsync(
+            http,
+            instrument,
+            new CandleSeries(instrument.Id, new SamplingRule(8, SamplingMethod.Hour, PriceType.Last), CandleOrigin.Provider),
+            UnixNanos.FromSeconds(Open),
+            UnixNanos.FromSeconds(Open + (4 * 3600)),
+            null,
+            UnixNanos.FromSeconds(Open + (2 * EightHours)),
+            CancellationToken.None);
+
+        Bar bar = Assert.Single(bars);
+        Assert.Equal(UnixNanos.FromSeconds(Open + EightHours), bar.EventTime);
+        Assert.Equal(49014.5m, bar.High.Value);
+        Assert.Equal(49014.5m, bar.Close.Value);
+        Assert.Equal(0.1188m, bar.Volume.Value);
     }
 
     // ----- gaps, which this venue does not leave -----
