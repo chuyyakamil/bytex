@@ -159,7 +159,9 @@ public static class GateHistory
         while (cursor <= lastOpenSeconds)
         {
             long windowEnd = Math.Min(lastOpenSeconds, cursor + (span * intervalSeconds));
-            JsonElement data = await CandlesAsync(http, candleSeries, cursor, windowEnd, ct).ConfigureAwait(false);
+            // A derivative candle opening at `to` comes back empty, and a longer delivery one without its part after `to`.
+            long to = spot ? windowEnd : windowEnd - (windowEnd % intervalSeconds) + intervalSeconds - 1;
+            JsonElement data = await CandlesAsync(http, candleSeries, cursor, to, ct).ConfigureAwait(false);
             foreach (JsonElement row in data.EnumerateArray())
             {
                 long openSeconds = spot ? row[0].LongValue() : row.Long("t");
