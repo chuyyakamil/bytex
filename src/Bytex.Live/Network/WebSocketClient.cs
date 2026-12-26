@@ -27,6 +27,9 @@ public sealed record WebSocketClientConfig
     /// <summary>Text to send as an application-level ping; null uses the WebSocket ping frame only.</summary>
     public string? PingMessage { get; init; }
 
+    /// <summary>Shortest time between two outgoing messages, for a venue that limits them; zero sends at once.</summary>
+    public TimeSpan MinSendInterval { get; init; } = TimeSpan.Zero;
+
     public int ReceiveBufferSize { get; init; } = 64 * 1024;
 
     public IReadOnlyDictionary<string, string> Headers { get; init; } = new Dictionary<string, string>();
@@ -188,6 +191,7 @@ public sealed class WebSocketClient : IAsyncDisposable
                     if (await send(frame.Payload, frame.Type, ct).ConfigureAwait(false))
                     {
                         outgoing.TryRead(out _);
+                        if (_config.MinSendInterval > TimeSpan.Zero) { await Task.Delay(_config.MinSendInterval, ct).ConfigureAwait(false); }
                         continue;
                     }
                 }

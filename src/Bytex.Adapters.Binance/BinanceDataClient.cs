@@ -78,7 +78,10 @@ public sealed class BinanceDataClient : DataClientBase
         NotifyConnected();
     }
 
-    private WebSocketClient CreateSocket(string url, bool market) => new(new WebSocketClientConfig { Url = new Uri(url) }, Log)
+    // Spot takes 5 incoming messages a second, pings included, and futures 10. Going over closes the connection.
+    private static readonly TimeSpan _sendInterval = TimeSpan.FromMilliseconds(250);
+
+    private WebSocketClient CreateSocket(string url, bool market) => new(new WebSocketClientConfig { Url = new Uri(url), MinSendInterval = _sendInterval }, Log)
     {
         OnText = HandleMessageAsync,
         OnConnected = async isReconnect =>
