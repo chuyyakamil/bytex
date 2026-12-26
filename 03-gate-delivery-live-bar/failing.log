@@ -1,0 +1,14 @@
+Test run for tests/Bytex.Adapters.Tests/bin/Debug/net10.0/Bytex.Adapters.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+[xUnit.net 00:00:02.15]     Bytex.Adapters.Tests.Gate.GateDataClientTests.A_closed_delivery_candle_has_the_trades_the_socket_left_out_of_it [FAIL]
+  Failed Bytex.Adapters.Tests.Gate.GateDataClientTests.A_closed_delivery_candle_has_the_trades_the_socket_left_out_of_it [460 ms]
+  Error Message:
+   Assert.Equal() Failure: Values differ
+Expected: 49275.1
+Actual:   49285.0
+  Stack Trace:
+     at Bytex.Adapters.Tests.Gate.GateDataClientTests.A_closed_delivery_candle_has_the_trades_the_socket_left_out_of_it() in tests/Bytex.Adapters.Tests/Gate/GateDataClientTests.cs:line 509
+   at Bytex.Adapters.Tests.Gate.GateDataClientTests.A_closed_delivery_candle_has_the_trades_the_socket_left_out_of_it() in tests/Bytex.Adapters.Tests/Gate/GateDataClientTests.cs:line 513
+--- End of stack trace from previous location ---
+
+Failed!  - Failed:     1, Passed:     0, Skipped:     0, Total:     1, Duration: 460 ms - Bytex.Adapters.Tests.dll (net10.0)

@@ -1,0 +1,18 @@
+Output of rest-latency.py 10. Delays are the scheduled ones, the time of each answer was not recorded.
+Every candle was polled repeatedly. Single reads by the client about 9.5 s after the close were still short at times, see live-client.txt.
+
+minutes from 1798291980 count 10 contracts 30 candles with trades 300 clock skew 0.50 s
+last trade at 0-57 s: 282 candles; volume differs from trades at {'+2s': 0, '+4s': 0, '+6s': 0, '+8s': 0, '+10s': 0, '+12s': 0, '+15s': 0, '+20s': 0, '+25s': 0, '+30s': 0, '+40s': 0, '+50s': 0} at the end 0
+last trade at 57-58 s: 5 candles; volume differs from trades at {'+2s': 0, '+4s': 0, '+6s': 0, '+8s': 0, '+10s': 0, '+12s': 0, '+15s': 0, '+20s': 0, '+25s': 0, '+30s': 0, '+40s': 0, '+50s': 0} at the end 0
+last trade at 58-59 s: 4 candles; volume differs from trades at {'+2s': 0, '+4s': 0, '+6s': 0, '+8s': 0, '+10s': 0, '+12s': 0, '+15s': 0, '+20s': 0, '+25s': 0, '+30s': 0, '+40s': 0, '+50s': 0} at the end 0
+last trade at 59-60 s: 9 candles; volume differs from trades at {'+2s': 9, '+4s': 8, '+6s': 1, '+8s': 0, '+10s': 0, '+12s': 0, '+15s': 0, '+20s': 0, '+25s': 0, '+30s': 0, '+40s': 0, '+50s': 0} at the end 0
+candles short at any poll: contract, open, last trade s, trades volume, polled volumes, final
+('XRP_USDT_20270108', 1798292040, 59.49000000953674, 4.0, [2.0, 2.0, 4.0, 4.0, 4.0, 4.0, 4.0, 4.0, 4.0, 4.0, 4.0, 4.0], 4.0)
+('ARB_USDT_20270108', 1798292040, 59.80999994277954, 3.0, [2.0, 2.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0], 3.0)
+('WLD_USDT_20270108', 1798292280, 59.90700006484985, 4.0, [2.0, 2.0, 4.0, 4.0, 4.0, 4.0, 4.0, 4.0, 4.0, 4.0, 4.0, 4.0], 4.0)
+('ETH_USDT_20270326', 1798292160, 59.40000009536743, 5.0, [3.0, 3.0, 5.0, 5.0, 5.0, 5.0, 5.0, 5.0, 5.0, 5.0, 5.0, 5.0], 5.0)
+('SOL_USDT_20270108', 1798292100, 59.57699990272522, 4.0, [3.0, 3.0, 4.0, 4.0, 4.0, 4.0, 4.0, 4.0, 4.0, 4.0, 4.0, 4.0], 4.0)
+('AVAX_USDT_20270108', 1798292280, 59.08699989318848, 2.0, [1.0, 1.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0], 2.0)
+('DOGE_USDT_20270108', 1798292520, 59.681999921798706, 3.0, [2.0, 2.0, 2.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0], 3.0)
+('XRP_USDT_20270101', 1798292100, 59.41199994087219, 6.0, [3.0, 3.0, 6.0, 6.0, 6.0, 6.0, 6.0, 6.0, 6.0, 6.0, 6.0, 6.0], 6.0)
+('ETH_USDT_20270108', 1798292520, 59.34299993515015, 6.0, [3.0, 6.0, 6.0, 6.0, 6.0, 6.0, 6.0, 6.0, 6.0, 6.0, 6.0, 6.0], 6.0)

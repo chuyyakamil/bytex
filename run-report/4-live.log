@@ -1,0 +1,203 @@
+$ BYTEX_LIVE_VENUE_TESTS=1 dotnet test tests/Bytex.Adapters.Tests --filter "FullyQualifiedName~Live"
+start 2026-12-26T11:39:56Z
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  Bytex.Core -> <repo>/src/Bytex.Core/bin/Debug/net10.0/Bytex.Core.dll
+  Bytex.Data -> <repo>/src/Bytex.Data/bin/Debug/net10.0/Bytex.Data.dll
+  Bytex.Backtest -> <repo>/src/Bytex.Backtest/bin/Debug/net10.0/Bytex.Backtest.dll
+  Bytex.Live -> <repo>/src/Bytex.Live/bin/Debug/net10.0/Bytex.Live.dll
+  Bytex.Adapters.Kucoin -> <repo>/src/Bytex.Adapters.Kucoin/bin/Debug/net10.0/Bytex.Adapters.Kucoin.dll
+  Bytex.Adapters.Databento -> <repo>/src/Bytex.Adapters.Databento/bin/Debug/net10.0/Bytex.Adapters.Databento.dll
+  Bytex.Adapters.Bybit -> <repo>/src/Bytex.Adapters.Bybit/bin/Debug/net10.0/Bytex.Adapters.Bybit.dll
+  Bytex.Adapters.Okx -> <repo>/src/Bytex.Adapters.Okx/bin/Debug/net10.0/Bytex.Adapters.Okx.dll
+  Bytex.Adapters.Binance -> <repo>/src/Bytex.Adapters.Binance/bin/Debug/net10.0/Bytex.Adapters.Binance.dll
+  Bytex.Adapters.Kraken -> <repo>/src/Bytex.Adapters.Kraken/bin/Debug/net10.0/Bytex.Adapters.Kraken.dll
+  Bytex.Adapters.Hyperliquid -> <repo>/src/Bytex.Adapters.Hyperliquid/bin/Debug/net10.0/Bytex.Adapters.Hyperliquid.dll
+  Bytex.Adapters.Bitget -> <repo>/src/Bytex.Adapters.Bitget/bin/Debug/net10.0/Bytex.Adapters.Bitget.dll
+  Bytex.Adapters.Tardis -> <repo>/src/Bytex.Adapters.Tardis/bin/Debug/net10.0/Bytex.Adapters.Tardis.dll
+  Bytex.Adapters.Gate -> <repo>/src/Bytex.Adapters.Gate/bin/Debug/net10.0/Bytex.Adapters.Gate.dll
+  Bytex.Adapters.Tests -> <repo>/tests/Bytex.Adapters.Tests/bin/Debug/net10.0/Bytex.Adapters.Tests.dll
+Test run for <repo>/tests/Bytex.Adapters.Tests/bin/Debug/net10.0/Bytex.Adapters.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+[xUnit.net 00:01:28.44]     Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.What_a_venue_lists_still_has_the_fields_the_recordings_assert(family: "kraken-futures", venue: "KRAKEN") [FAIL]
+  Failed Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.What_a_venue_lists_still_has_the_fields_the_recordings_assert(family: "kraken-futures", venue: "KRAKEN") [1 m 20 s]
+  Error Message:
+   System.Net.Http.HttpRequestException : The SSL connection could not be established, see inner exception.
+---- System.IO.IOException : Received an unexpected EOF or 0 bytes from the transport stream.
+  Stack Trace:
+     at System.Net.Http.ConnectHelper.EstablishSslConnectionAsync(SslClientAuthenticationOptions sslOptions, HttpRequestMessage request, Boolean async, Stream stream, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.DecompressionHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Bytex.Live.Network.HttpClientWrapper.SendAsync(HttpMethod method, String path, IReadOnlyDictionary`2 query, HttpContent body, IReadOnlyDictionary`2 headers, Int32 weight, CancellationToken ct) in <repo>/src/Bytex.Live/Network/HttpClientWrapper.cs:line 285
+   at Bytex.Adapters.Kraken.KrakenHttp.GetPublicAsync(String path, IReadOnlyDictionary`2 query, CancellationToken ct) in <repo>/src/Bytex.Adapters.Kraken/KrakenCommon.cs:line 398
+   at Bytex.Adapters.Kraken.KrakenFuturesInstrumentProvider.CatalogAsync(CancellationToken ct) in <repo>/src/Bytex.Adapters.Kraken/KrakenFutures.cs:line 414
+   at Bytex.Adapters.Kraken.KrakenFuturesInstrumentProvider.LoadAllAsync(CancellationToken ct, IReadOnlyDictionary`2 filters) in <repo>/src/Bytex.Adapters.Kraken/KrakenFutures.cs:line 356
+   at Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.LoadOnceAsync(String family) in <repo>/tests/Bytex.Adapters.Tests/Live/LiveInstrumentShapeTests.cs:line 85
+   at Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.What_a_venue_lists_still_has_the_fields_the_recordings_assert(String family, String venue) in <repo>/tests/Bytex.Adapters.Tests/Live/LiveInstrumentShapeTests.cs:line 99
+--- End of stack trace from previous location ---
+----- Inner Stack Trace -----
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at System.Net.Http.ConnectHelper.EstablishSslConnectionAsync(SslClientAuthenticationOptions sslOptions, HttpRequestMessage request, Boolean async, Stream stream, CancellationToken cancellationToken)
+[xUnit.net 00:03:49.45]     Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.What_a_venue_lists_still_has_the_fields_the_recordings_assert(family: "okx-swap", venue: "OKX") [FAIL]
+  Failed Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.What_a_venue_lists_still_has_the_fields_the_recordings_assert(family: "okx-swap", venue: "OKX") [46 s]
+  Error Message:
+   System.Net.Http.HttpRequestException : The SSL connection could not be established, see inner exception.
+---- System.IO.IOException : Received an unexpected EOF or 0 bytes from the transport stream.
+  Stack Trace:
+     at System.Net.Http.ConnectHelper.EstablishSslConnectionAsync(SslClientAuthenticationOptions sslOptions, HttpRequestMessage request, Boolean async, Stream stream, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.DecompressionHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Bytex.Live.Network.HttpClientWrapper.SendAsync(HttpMethod method, String path, IReadOnlyDictionary`2 query, HttpContent body, IReadOnlyDictionary`2 headers, Int32 weight, CancellationToken ct) in <repo>/src/Bytex.Live/Network/HttpClientWrapper.cs:line 285
+   at Bytex.Adapters.Okx.OkxHttp.SendOnceAsync(HttpMethod method, String path, IReadOnlyDictionary`2 query, String json, Boolean signed, CancellationToken ct) in <repo>/src/Bytex.Adapters.Okx/OkxCommon.cs:line 662
+   at Bytex.Adapters.Okx.OkxHttp.SendAsync(HttpMethod method, String path, IReadOnlyDictionary`2 query, String json, Boolean signed, CancellationToken ct) in <repo>/src/Bytex.Adapters.Okx/OkxCommon.cs:line 627
+   at Bytex.Adapters.Okx.OkxInstrumentProvider.LoadAllAsync(CancellationToken ct, IReadOnlyDictionary`2 filters) in <repo>/src/Bytex.Adapters.Okx/OkxInstruments.cs:line 67
+   at Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.LoadOnceAsync(String family) in <repo>/tests/Bytex.Adapters.Tests/Live/LiveInstrumentShapeTests.cs:line 85
+   at Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.What_a_venue_lists_still_has_the_fields_the_recordings_assert(String family, String venue) in <repo>/tests/Bytex.Adapters.Tests/Live/LiveInstrumentShapeTests.cs:line 99
+--- End of stack trace from previous location ---
+----- Inner Stack Trace -----
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at System.Net.Http.ConnectHelper.EstablishSslConnectionAsync(SslClientAuthenticationOptions sslOptions, HttpRequestMessage request, Boolean async, Stream stream, CancellationToken cancellationToken)
+[xUnit.net 00:04:53.63]     Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.What_a_venue_lists_still_has_the_fields_the_recordings_assert(family: "okx-spot", venue: "OKX") [FAIL]
+  Failed Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.What_a_venue_lists_still_has_the_fields_the_recordings_assert(family: "okx-spot", venue: "OKX") [1 m]
+  Error Message:
+   System.Threading.Tasks.TaskCanceledException : The request was canceled due to the configured HttpClient.Timeout of 30 seconds elapsing.
+---- System.TimeoutException : A task was canceled.
+-------- System.Threading.Tasks.TaskCanceledException : A task was canceled.
+  Stack Trace:
+     at System.Net.Http.HttpClient.HandleFailure(Exception e, Boolean telemetryStarted, HttpResponseMessage response, CancellationTokenSource cts, CancellationToken cancellationToken, CancellationTokenSource pendingRequestsCts)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Bytex.Live.Network.HttpClientWrapper.SendAsync(HttpMethod method, String path, IReadOnlyDictionary`2 query, HttpContent body, IReadOnlyDictionary`2 headers, Int32 weight, CancellationToken ct) in <repo>/src/Bytex.Live/Network/HttpClientWrapper.cs:line 285
+   at Bytex.Adapters.Okx.OkxHttp.SendOnceAsync(HttpMethod method, String path, IReadOnlyDictionary`2 query, String json, Boolean signed, CancellationToken ct) in <repo>/src/Bytex.Adapters.Okx/OkxCommon.cs:line 662
+   at Bytex.Adapters.Okx.OkxHttp.SendAsync(HttpMethod method, String path, IReadOnlyDictionary`2 query, String json, Boolean signed, CancellationToken ct) in <repo>/src/Bytex.Adapters.Okx/OkxCommon.cs:line 627
+   at Bytex.Adapters.Okx.OkxInstrumentProvider.LoadAllAsync(CancellationToken ct, IReadOnlyDictionary`2 filters) in <repo>/src/Bytex.Adapters.Okx/OkxInstruments.cs:line 67
+   at Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.LoadOnceAsync(String family) in <repo>/tests/Bytex.Adapters.Tests/Live/LiveInstrumentShapeTests.cs:line 85
+   at Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.What_a_venue_lists_still_has_the_fields_the_recordings_assert(String family, String venue) in <repo>/tests/Bytex.Adapters.Tests/Live/LiveInstrumentShapeTests.cs:line 99
+--- End of stack trace from previous location ---
+----- Inner Stack Trace -----
+
+----- Inner Stack Trace -----
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.DecompressionHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+[xUnit.net 00:05:23.66]     Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.A_derivative_family_still_publishes_what_it_requires(family: "okx-swap") [FAIL]
+  Failed Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.A_derivative_family_still_publishes_what_it_requires(family: "okx-swap") [< 1 ms]
+  Error Message:
+   System.Net.Http.HttpRequestException : The SSL connection could not be established, see inner exception.
+---- System.IO.IOException : Received an unexpected EOF or 0 bytes from the transport stream.
+  Stack Trace:
+     at System.Net.Http.ConnectHelper.EstablishSslConnectionAsync(SslClientAuthenticationOptions sslOptions, HttpRequestMessage request, Boolean async, Stream stream, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.DecompressionHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Bytex.Live.Network.HttpClientWrapper.SendAsync(HttpMethod method, String path, IReadOnlyDictionary`2 query, HttpContent body, IReadOnlyDictionary`2 headers, Int32 weight, CancellationToken ct) in <repo>/src/Bytex.Live/Network/HttpClientWrapper.cs:line 285
+   at Bytex.Adapters.Okx.OkxHttp.SendOnceAsync(HttpMethod method, String path, IReadOnlyDictionary`2 query, String json, Boolean signed, CancellationToken ct) in <repo>/src/Bytex.Adapters.Okx/OkxCommon.cs:line 662
+   at Bytex.Adapters.Okx.OkxHttp.SendAsync(HttpMethod method, String path, IReadOnlyDictionary`2 query, String json, Boolean signed, CancellationToken ct) in <repo>/src/Bytex.Adapters.Okx/OkxCommon.cs:line 627
+   at Bytex.Adapters.Okx.OkxInstrumentProvider.LoadAllAsync(CancellationToken ct, IReadOnlyDictionary`2 filters) in <repo>/src/Bytex.Adapters.Okx/OkxInstruments.cs:line 67
+   at Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.LoadOnceAsync(String family) in <repo>/tests/Bytex.Adapters.Tests/Live/LiveInstrumentShapeTests.cs:line 85
+   at Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.A_derivative_family_still_publishes_what_it_requires(String family) in <repo>/tests/Bytex.Adapters.Tests/Live/LiveInstrumentShapeTests.cs:line 143
+--- End of stack trace from previous location ---
+----- Inner Stack Trace -----
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at System.Net.Http.ConnectHelper.EstablishSslConnectionAsync(SslClientAuthenticationOptions sslOptions, HttpRequestMessage request, Boolean async, Stream stream, CancellationToken cancellationToken)
+[xUnit.net 00:05:23.67]     Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.A_venue_that_publishes_a_leverage_ceiling_still_puts_it_on_the_instrument(family: "okx-swap") [FAIL]
+  Failed Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.A_venue_that_publishes_a_leverage_ceiling_still_puts_it_on_the_instrument(family: "okx-swap") [< 1 ms]
+  Error Message:
+   System.Net.Http.HttpRequestException : The SSL connection could not be established, see inner exception.
+---- System.IO.IOException : Received an unexpected EOF or 0 bytes from the transport stream.
+  Stack Trace:
+     at System.Net.Http.ConnectHelper.EstablishSslConnectionAsync(SslClientAuthenticationOptions sslOptions, HttpRequestMessage request, Boolean async, Stream stream, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.DecompressionHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Bytex.Live.Network.HttpClientWrapper.SendAsync(HttpMethod method, String path, IReadOnlyDictionary`2 query, HttpContent body, IReadOnlyDictionary`2 headers, Int32 weight, CancellationToken ct) in <repo>/src/Bytex.Live/Network/HttpClientWrapper.cs:line 285
+   at Bytex.Adapters.Okx.OkxHttp.SendOnceAsync(HttpMethod method, String path, IReadOnlyDictionary`2 query, String json, Boolean signed, CancellationToken ct) in <repo>/src/Bytex.Adapters.Okx/OkxCommon.cs:line 662
+   at Bytex.Adapters.Okx.OkxHttp.SendAsync(HttpMethod method, String path, IReadOnlyDictionary`2 query, String json, Boolean signed, CancellationToken ct) in <repo>/src/Bytex.Adapters.Okx/OkxCommon.cs:line 627
+   at Bytex.Adapters.Okx.OkxInstrumentProvider.LoadAllAsync(CancellationToken ct, IReadOnlyDictionary`2 filters) in <repo>/src/Bytex.Adapters.Okx/OkxInstruments.cs:line 67
+   at Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.LoadOnceAsync(String family) in <repo>/tests/Bytex.Adapters.Tests/Live/LiveInstrumentShapeTests.cs:line 85
+   at Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.A_venue_that_publishes_a_leverage_ceiling_still_puts_it_on_the_instrument(String family) in <repo>/tests/Bytex.Adapters.Tests/Live/LiveInstrumentShapeTests.cs:line 171
+--- End of stack trace from previous location ---
+----- Inner Stack Trace -----
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at System.Net.Http.ConnectHelper.EstablishSslConnectionAsync(SslClientAuthenticationOptions sslOptions, HttpRequestMessage request, Boolean async, Stream stream, CancellationToken cancellationToken)
+[xUnit.net 00:06:29.08]     Bytex.Adapters.Tests.Live.LiveHistoryShapeTests.A_candle_still_has_the_shape_the_recordings_assert(family: "okx-swap") [FAIL]
+  Failed Bytex.Adapters.Tests.Live.LiveHistoryShapeTests.A_candle_still_has_the_shape_the_recordings_assert(family: "okx-swap") [1 m 5 s]
+  Error Message:
+   System.Net.Http.HttpRequestException : The SSL connection could not be established, see inner exception.
+---- System.IO.IOException : Received an unexpected EOF or 0 bytes from the transport stream.
+  Stack Trace:
+     at System.Net.Http.ConnectHelper.EstablishSslConnectionAsync(SslClientAuthenticationOptions sslOptions, HttpRequestMessage request, Boolean async, Stream stream, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.DecompressionHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Bytex.Live.Network.HttpClientWrapper.SendAsync(HttpMethod method, String path, IReadOnlyDictionary`2 query, HttpContent body, IReadOnlyDictionary`2 headers, Int32 weight, CancellationToken ct) in <repo>/src/Bytex.Live/Network/HttpClientWrapper.cs:line 285
+   at Bytex.Adapters.Okx.OkxHttp.SendOnceAsync(HttpMethod method, String path, IReadOnlyDictionary`2 query, String json, Boolean signed, CancellationToken ct) in <repo>/src/Bytex.Adapters.Okx/OkxCommon.cs:line 662
+   at Bytex.Adapters.Okx.OkxHttp.SendAsync(HttpMethod method, String path, IReadOnlyDictionary`2 query, String json, Boolean signed, CancellationToken ct) in <repo>/src/Bytex.Adapters.Okx/OkxCommon.cs:line 627
+   at Bytex.Adapters.Okx.OkxInstrumentProvider.LoadAllAsync(CancellationToken ct, IReadOnlyDictionary`2 filters) in <repo>/src/Bytex.Adapters.Okx/OkxInstruments.cs:line 67
+   at Bytex.Adapters.Tests.Live.LiveHistoryShapeTests.FetchAsync(String family, DateTimeOffset start, DateTimeOffset end) in <repo>/tests/Bytex.Adapters.Tests/Live/LiveHistoryShapeTests.cs:line 60
+   at Bytex.Adapters.Tests.Live.LiveHistoryShapeTests.A_candle_still_has_the_shape_the_recordings_assert(String family) in <repo>/tests/Bytex.Adapters.Tests/Live/LiveHistoryShapeTests.cs:line 202
+--- End of stack trace from previous location ---
+----- Inner Stack Trace -----
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at System.Net.Http.ConnectHelper.EstablishSslConnectionAsync(SslClientAuthenticationOptions sslOptions, HttpRequestMessage request, Boolean async, Stream stream, CancellationToken cancellationToken)
+[xUnit.net 00:09:32.33]     Bytex.Adapters.Tests.Live.LiveHistoryShapeTests.The_last_bar_of_a_window_is_the_one_that_opens_at_its_end(family: "okx-swap") [FAIL]
+  Failed Bytex.Adapters.Tests.Live.LiveHistoryShapeTests.The_last_bar_of_a_window_is_the_one_that_opens_at_its_end(family: "okx-swap") [1 m]
+  Error Message:
+   System.Threading.Tasks.TaskCanceledException : The request was canceled due to the configured HttpClient.Timeout of 30 seconds elapsing.
+---- System.TimeoutException : A task was canceled.
+-------- System.Threading.Tasks.TaskCanceledException : A task was canceled.
+  Stack Trace:
+     at System.Net.Http.HttpClient.HandleFailure(Exception e, Boolean telemetryStarted, HttpResponseMessage response, CancellationTokenSource cts, CancellationToken cancellationToken, CancellationTokenSource pendingRequestsCts)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Bytex.Live.Network.HttpClientWrapper.SendAsync(HttpMethod method, String path, IReadOnlyDictionary`2 query, HttpContent body, IReadOnlyDictionary`2 headers, Int32 weight, CancellationToken ct) in <repo>/src/Bytex.Live/Network/HttpClientWrapper.cs:line 285
+   at Bytex.Adapters.Okx.OkxHttp.SendOnceAsync(HttpMethod method, String path, IReadOnlyDictionary`2 query, String json, Boolean signed, CancellationToken ct) in <repo>/src/Bytex.Adapters.Okx/OkxCommon.cs:line 662
+   at Bytex.Adapters.Okx.OkxHttp.SendAsync(HttpMethod method, String path, IReadOnlyDictionary`2 query, String json, Boolean signed, CancellationToken ct) in <repo>/src/Bytex.Adapters.Okx/OkxCommon.cs:line 627
+   at Bytex.Adapters.Okx.OkxInstrumentProvider.LoadAllAsync(CancellationToken ct, IReadOnlyDictionary`2 filters) in <repo>/src/Bytex.Adapters.Okx/OkxInstruments.cs:line 67
+   at Bytex.Adapters.Tests.Live.LiveHistoryShapeTests.FetchAsync(String family, DateTimeOffset start, DateTimeOffset end) in <repo>/tests/Bytex.Adapters.Tests/Live/LiveHistoryShapeTests.cs:line 60
+   at Bytex.Adapters.Tests.Live.LiveHistoryShapeTests.WindowAsync(String family) in <repo>/tests/Bytex.Adapters.Tests/Live/LiveHistoryShapeTests.cs:line 189
+   at Bytex.Adapters.Tests.Live.LiveHistoryShapeTests.The_last_bar_of_a_window_is_the_one_that_opens_at_its_end(String family) in <repo>/tests/Bytex.Adapters.Tests/Live/LiveHistoryShapeTests.cs:line 164
+--- End of stack trace from previous location ---
+----- Inner Stack Trace -----
+
+----- Inner Stack Trace -----
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.DecompressionHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+
+Failed!  - Failed:     7, Passed:    65, Skipped:     0, Total:    72, Duration: 11 m 31 s - Bytex.Adapters.Tests.dll (net10.0)
+exit=1 elapsed=706s end 2026-12-26T11:51:42Z

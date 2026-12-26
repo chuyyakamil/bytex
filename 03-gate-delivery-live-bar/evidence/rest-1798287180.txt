@@ -1,0 +1,2 @@
+REST, read 2026-12-26T12:49:20Z: GET /api/v4/delivery/usdt/candlesticks?contract=BTC_USDT_20270108&interval=1m&from=1798287180&to=1798287239
+[{"t":1798287180,"o":"49285","v":5,"h":"49285","c":"49275.1","l":"49275.1"}]

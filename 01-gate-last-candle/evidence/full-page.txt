@@ -1,0 +1,18 @@
+One full page of closed candles, futures and delivery, with the `to` sent before the fix and after it. Last tuple: status, rows, first t, last row.
+2026-12-26T14:36:30Z
+futures BTC_USDT 1m before fix: 1999 intervals from 1798175220 to 1798295160 (200, 2000, 1798175220, {'o': '49363', 'v': 0, 't': 1798295160, 'c': '49363', 'l': '49363', 'h': '49363', 'sum': '0'})
+futures BTC_USDT 1m after fix: +interval-1s from 1798175220 to 1798295219 (200, 2000, 1798175220, {'o': '49362.9', 'v': 90367, 't': 1798295160, 'c': '49348', 'l': '49342.6', 'h': '49362.9', 'sum': '445976.9178'})
+futures BTC_USDT 1m 2000 intervals from 1798175160 to 1798295160 (200, 2001, 1798175160, {'o': '49363', 'v': 0, 't': 1798295160, 'c': '49363', 'l': '49363', 'h': '49363', 'sum': '0'})
+futures BTC_USDT 1m 2000 +interval-1s from 1798175160 to 1798295219 (200, 2000, 1798175220, {'o': '49362.9', 'v': 90367, 't': 1798295160, 'c': '49348', 'l': '49342.6', 'h': '49362.9', 'sum': '445976.9178'})
+futures BTC_USDT 5m before fix: 1999 intervals from 1797693000 to 1798292700 (200, 2000, 1797693000, {'o': '49289.9', 'v': 0, 't': 1798292700, 'c': '49289.9', 'l': '49289.9', 'h': '49289.9', 'sum': '0'})
+futures BTC_USDT 5m after fix: +interval-1s from 1797693000 to 1798292999 (200, 2000, 1797693000, {'o': '49289.8', 'v': 600931, 't': 1798292700, 'c': '49339.6', 'l': '49285', 'h': '49346.4', 'sum': '2963738.10789'})
+futures BTC_USDT 5m 2000 intervals from 1797692700 to 1798292700 (200, 2001, 1797692700, {'o': '49289.9', 'v': 0, 't': 1798292700, 'c': '49289.9', 'l': '49289.9', 'h': '49289.9', 'sum': '0'})
+futures BTC_USDT 5m 2000 +interval-1s from 1797692700 to 1798292999 (200, 2000, 1797693000, {'o': '49289.8', 'v': 600931, 't': 1798292700, 'c': '49339.6', 'l': '49285', 'h': '49346.4', 'sum': '2963738.10789'})
+delivery BTC_USDT_20270101 1m before fix: 1999 intervals from 1798175220 to 1798295160 (200, 2000, 1798175220, {'t': 1798295160, 'o': '49357.8', 'c': '49357.8', 'v': 0, 'l': '49357.8', 'h': '49357.8'})
+delivery BTC_USDT_20270101 1m after fix: +interval-1s from 1798175220 to 1798295219 (200, 2000, 1798175220, {'t': 1798295160, 'o': '49376.8', 'v': 2, 'h': '49376.8', 'c': '49376.8', 'l': '49376.8'})
+delivery BTC_USDT_20270101 1m 2000 intervals from 1798175160 to 1798295160 (400, '{"label":"INVALID_PARAM_VALUE","detail":"Invalid request parameter `from` value: 1798175160"}\n')
+delivery BTC_USDT_20270101 1m 2000 +interval-1s from 1798175160 to 1798295219 (400, '{"label":"INVALID_PARAM_VALUE","detail":"Invalid request parameter `from` value: 1798175160"}\n')
+delivery BTC_USDT_20270101 5m before fix: 1999 intervals from 1797693000 to 1798292700 (200, 2000, 1797693000, {'t': 1798292700, 'o': '49310.7', 'c': '49310.7', 'v': 0, 'l': '49310.7', 'h': '49310.7'})
+delivery BTC_USDT_20270101 5m after fix: +interval-1s from 1797693000 to 1798292999 (200, 2000, 1797693000, {'t': 1798292700, 'o': '49314.4', 'v': 14, 'h': '49352.6', 'c': '49352.6', 'l': '49314.4'})
+delivery BTC_USDT_20270101 5m 2000 intervals from 1797692700 to 1798292700 (400, '{"label":"INVALID_PARAM_VALUE","detail":"Invalid request parameter `from` value: 1797692700"}\n')
+delivery BTC_USDT_20270101 5m 2000 +interval-1s from 1797692700 to 1798292999 (400, '{"label":"INVALID_PARAM_VALUE","detail":"Invalid request parameter `from` value: 1797692700"}\n')

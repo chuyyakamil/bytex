@@ -1,0 +1,71 @@
+Base 0cc833dadc17d5e616a2109f1c7f184541184ab8, commit 7a5e2f9317a51c1e0f3bc4bfb5257bb8e77bbd31. Debug build of Bytex.slnx: 0 warnings, 0 errors on both.
+
+project          base pass/fail/skip   branch pass/fail/skip
+Adapters                    2509/0/5                2509/0/5
+Backtest                    1003/0/0                1003/0/0
+Cli                          350/0/0                 350/0/0
+Core                        2061/0/0                2061/0/0
+Data                         413/0/9                 413/0/9
+Documents                    635/0/0                 642/0/0
+Indicators                   511/0/0                 536/0/0
+Live                        428/0/10                428/0/10
+
+Last line of each branch run:
+Passed!  - Failed:     0, Passed:  2509, Skipped:     5, Total:  2514, Duration: 22 s - Bytex.Adapters.Tests.dll (net10.0)
+Passed!  - Failed:     0, Passed:  1003, Skipped:     0, Total:  1003, Duration: 15 s - Bytex.Backtest.Tests.dll (net10.0)
+Passed!  - Failed:     0, Passed:  2061, Skipped:     0, Total:  2061, Duration: 3 s - Bytex.Core.Tests.dll (net10.0)
+Passed!  - Failed:     0, Passed:   413, Skipped:     9, Total:   422, Duration: 6 s - Bytex.Data.Tests.dll (net10.0)
+Passed!  - Failed:     0, Passed:   642, Skipped:     0, Total:   642, Duration: 9 s - Bytex.Documents.Tests.dll (net10.0)
+Passed!  - Failed:     0, Passed:   536, Skipped:     0, Total:   536, Duration: 435 ms - Bytex.Indicators.Tests.dll (net10.0)
+Passed!  - Failed:     0, Passed:   428, Skipped:    10, Total:   438, Duration: 9 s - Bytex.Live.Tests.dll (net10.0)
+Passed!  - Failed:     0, Passed:   350, Skipped:     0, Total:   350, Duration: 11 m 39 s - Bytex.Cli.Tests.dll (net10.0)
+
+Mutations, one at a time, run against the Vortex, contract, factory, period, catalog, document input and output-unit tests:
+KILLED     10 failed  swap +VM reference to previous high
+KILLED     10 failed  swap -VM reference to previous low
+KILLED      4 failed  drop abs on -VM
+KILLED      4 failed  drop |high - previous close| from TR
+KILLED      5 failed  drop |low - previous close| from TR
+KILLED      5 failed  TR ignores the gap
+KILLED      6 failed  ready one bar early
+KILLED      4 failed  partial values during warm-up
+KILLED      2 failed  no zero guard
+KILLED      8 failed  window never evicts
+KILLED      2 failed  Reset keeps the count
+KILLED      2 failed  Reset keeps the window
+KILLED      1 failed  commit before the overflow check
+KILLED      1 failed  single value accepted
+KILLED      1 failed  plain decimal running sum
+KILLED      6 failed  factory ignores period
+KILLED      2 failed  node outputs swapped
+KILLED      1 failed  node ignores period
+KILLED      2 failed  node output without a unit
+KILLED      4 failed  drop abs on +VM
+KILLED     11 failed  negate +VM
+KILLED     11 failed  negate -VM
+KILLED      8 failed  TR ignores high - low
+KILLED      5 failed  |low - previous close| without abs
+KILLED     11 failed  previous high not stored
+KILLED     11 failed  previous low not stored
+KILLED     11 failed  previous close not stored
+KILLED      1 failed  previous bar stored before the overflow check
+KILLED      1 failed  minus sum committed before the overflow check
+KILLED      9 failed  +VM never evicts
+KILLED      9 failed  -VM never evicts
+KILLED      8 failed  TR never evicts
+KILLED      1 failed  plain decimal -VM sum
+KILLED      1 failed  plain decimal TR sum
+KILLED      2 failed  Reset keeps the +VM sum
+KILLED      2 failed  Reset keeps the -VM sum
+KILLED      2 failed  Reset keeps the TR sum
+KILLED      2 failed  Reset keeps PlusVi
+KILLED      2 failed  Reset keeps MinusVi
+KILLED      2 failed  Reset keeps HasInputs
+KILLED      1 failed  quote accepted
+KILLED      1 failed  trade accepted
+KILLED      2 failed  period zero accepted
+KILLED      1 failed  default period 13
+KILLED      1 failed  node fallback period 13
+KILLED      3 failed  node declared default 13
+KILLED      2 failed  minusVi output without a unit
+not killed: 0 of 47

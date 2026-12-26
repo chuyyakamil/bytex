@@ -1,0 +1,56 @@
+From b878875cba29aba1006354425e4b1f3731aef8a0 Mon Sep 17 00:00:00 2001
+From: chuyyakamil <chuyyakamil@users.noreply.github.com>
+Date: Sat, 26 Dec 2026 12:11:51 +0000
+Subject: [PATCH] test(binance): cover a burst of subscriptions
+
+---
+ .../Binance/BinanceDataClientStreamTests.cs   | 33 +++++++++++++++++++
+ 1 file changed, 33 insertions(+)
+
+diff --git a/tests/Bytex.Adapters.Tests/Binance/BinanceDataClientStreamTests.cs b/tests/Bytex.Adapters.Tests/Binance/BinanceDataClientStreamTests.cs
+index 231e2eb..f0c3fe0 100644
+--- a/tests/Bytex.Adapters.Tests/Binance/BinanceDataClientStreamTests.cs
++++ b/tests/Bytex.Adapters.Tests/Binance/BinanceDataClientStreamTests.cs
+@@ -470,6 +470,39 @@ public sealed class BinanceDataClientStreamTests
+         Assert.Equal("SUBSCRIBE btcusdt@bookTicker,btcusdt@trade", resubscription);
+     }
+ 
++    [Theory]
++    [InlineData(BinanceAccountType.Spot, 5)]
++    [InlineData(BinanceAccountType.CoinMFutures, 10)]
++    public async Task A_burst_of_subscriptions_stays_inside_the_message_limit_of_the_venue(BinanceAccountType type, int messagesPerSecond)
++    {
++        await using Rig rig = await Rig.ConnectAsync(type);
++        MarketKey id = type == BinanceAccountType.Spot ? _spotBtc : _coinMBtc;
++        string symbol = type == BinanceAccountType.Spot ? "btcusdt" : "btcusd_perp";
++        string[] steps = ["minute/1", "minute/3", "minute/5", "minute/15", "minute/30", "hour/1", "hour/2", "hour/4", "hour/6", "hour/8", "hour/12"];
++        string[] intervals = ["1m", "3m", "5m", "15m", "30m", "1h", "2h", "4h", "6h", "8h", "12h"];
++        await rig.Client.SubscribeAsync(Commands.Quotes(id), CancellationToken.None);
++        await rig.Client.SubscribeAsync(Commands.Trades(id), CancellationToken.None);
++        foreach (string step in steps)
++        {
++            await rig.Client.SubscribeAsync(Commands.Bars(CandleSeries.Parse($"bx-candle:v2/{id.ToString()["bx-market:v2/".Length..]}/{step}/last/provider")), CancellationToken.None);
++        }
++
++        List<string> expected = [$"{symbol}@bookTicker", $"{symbol}@trade", .. intervals.Select(i => $"{symbol}@kline_{i}")];
++        List<string> requested = [];
++        List<TimeSpan> arrivals = [];
++        var clock = System.Diagnostics.Stopwatch.StartNew();
++        while (requested.Count < expected.Count)
++        {
++            string message = await rig.NextControlMessageAsync();
++            arrivals.Add(clock.Elapsed);
++            requested.AddRange(message["SUBSCRIBE ".Length..].Split(','));
++        }
++
++        Assert.Equal(expected.Order(StringComparer.Ordinal), requested.Order(StringComparer.Ordinal));
++        int busiest = arrivals.Max(from => arrivals.Count(at => at >= from && at < from + TimeSpan.FromSeconds(1)));
++        Assert.True(busiest <= messagesPerSecond, $"{busiest} messages inside one second, the venue allows {messagesPerSecond}");
++    }
++
+     [Fact]
+     public async Task Malformed_and_unknown_symbol_messages_are_skipped_without_breaking_the_stream()
+     {
+-- 
+2.43.0
+

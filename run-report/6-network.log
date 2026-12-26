@@ -1,0 +1,42 @@
+$ curl -v --max-time 12 https://futures.kraken.com/  (2026-12-26T14:34:35Z)
+* Host futures.kraken.com:443 was resolved.
+* IPv6: (none)
+* IPv4: 104.16.14.28, 104.16.15.28
+*   Trying 104.16.14.28:443...
+* Connected to futures.kraken.com (104.16.14.28) port 443
+* ALPN: curl offers h2,http/1.1
+* TLSv1.3 (OUT), TLS handshake, Client hello (1):
+*  CAfile: /etc/ssl/certs/ca-certificates.crt
+*  CApath: /etc/ssl/certs
+* Connection timed out after 12002 milliseconds
+* Closing connection
+
+$ curl -v --max-time 12 https://www.okx.com/  (2026-12-26T14:34:47Z)
+* Host www.okx.com:443 was resolved.
+* IPv6: 2a06:98c1:3108::6812:2bae, 2a06:98c1:3103::ac40:9052
+* IPv4: 172.64.144.82, 104.18.43.174
+*   Trying 172.64.144.82:443...
+* Connected to www.okx.com (172.64.144.82) port 443
+* ALPN: curl offers h2,http/1.1
+* TLSv1.3 (OUT), TLS handshake, Client hello (1):
+*  CAfile: /etc/ssl/certs/ca-certificates.crt
+*  CApath: /etc/ssl/certs
+* Connection timed out after 12002 milliseconds
+* Closing connection
+
+$ curl -v --max-time 12 https://api.kraken.com/  (2026-12-26T14:34:59Z)
+* Host api.kraken.com:443 was resolved.
+* IPv6: (none)
+* IPv4: 104.16.14.28, 104.16.15.28
+*   Trying 104.16.14.28:443...
+* Connected to api.kraken.com (104.16.14.28) port 443
+* ALPN: curl offers h2,http/1.1
+* TLSv1.3 (OUT), TLS handshake, Client hello (1):
+*  CAfile: /etc/ssl/certs/ca-certificates.crt
+*  CApath: /etc/ssl/certs
+* TLSv1.3 (IN), TLS handshake, Server hello (2):
+* TLSv1.3 (IN), TLS handshake, Encrypted Extensions (8):
+* TLSv1.3 (IN), TLS handshake, Certificate (11):
+* TLSv1.3 (IN), TLS handshake, CERT verify (15):
+* TLSv1.3 (IN), TLS handshake, Finished (20):
+

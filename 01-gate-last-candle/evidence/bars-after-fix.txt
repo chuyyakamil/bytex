@@ -1,0 +1,126 @@
+RequestBars through the Gate clients, live, after fix.patch. DIFF: the same bar differed between two request windows.
+DIFF lines: 0
+Windows: limit20 = last 20 bars; window12 = 12 intervals, start and end aligned; start+lim5 / end+lim5 = 5 bars from one side.
+AFTEREND: the last bar opens at the requested end, so its close time is after it. Expected, same with and without the fix.
+
+== gate-Delivery
+  1Minute limit20: n=20 12-26 11:54..2026-12-26 12:13
+  1Minute window12: n=14 12-26 11:56..2026-12-26 12:09 AFTEREND
+  1Minute start+lim5: n=5 12-26 11:56..2026-12-26 12:00
+  1Minute end+lim5: n=5 12-26 12:05..2026-12-26 12:09 AFTEREND
+  1Minute win+lim5: n=5 12-26 11:56..2026-12-26 12:00
+  5Minute limit20: n=20 12-26 10:35..2026-12-26 12:10
+  5Minute window12: n=14 12-26 10:45..2026-12-26 11:50 AFTEREND
+  5Minute start+lim5: n=5 12-26 10:45..2026-12-26 11:05
+  5Minute end+lim5: n=5 12-26 11:30..2026-12-26 11:50 AFTEREND
+  5Minute win+lim5: n=5 12-26 10:45..2026-12-26 11:05
+  30Minute limit20: n=20 12-26 02:30..2026-12-26 12:00
+  30Minute window12: n=14 12-26 03:30..2026-12-26 10:00 AFTEREND
+  30Minute start+lim5: n=5 12-26 03:30..2026-12-26 05:30
+  30Minute end+lim5: n=5 12-26 08:00..2026-12-26 10:00 AFTEREND
+  30Minute win+lim5: n=5 12-26 03:30..2026-12-26 05:30
+  1Hour limit20: n=20 12-25 17:00..2026-12-26 12:00
+  1Hour window12: n=14 12-25 19:00..2026-12-26 08:00 AFTEREND
+  1Hour start+lim5: n=5 12-25 19:00..2026-12-25 23:00
+  1Hour end+lim5: n=5 12-26 04:00..2026-12-26 08:00 AFTEREND
+  1Hour win+lim5: n=5 12-25 19:00..2026-12-25 23:00
+  2Hour limit20: n=20 12-24 22:00..2026-12-26 12:00
+  2Hour window12: n=14 12-25 02:00..2026-12-26 04:00 AFTEREND
+  2Hour start+lim5: n=5 12-25 02:00..2026-12-25 10:00
+  2Hour end+lim5: n=5 12-25 20:00..2026-12-26 04:00 AFTEREND
+  2Hour win+lim5: n=5 12-25 02:00..2026-12-25 10:00
+  4Hour limit20: n=20 12-23 08:00..2026-12-26 12:00
+  4Hour window12: n=14 12-23 16:00..2026-12-25 20:00 AFTEREND
+  4Hour start+lim5: n=5 12-23 16:00..2026-12-24 08:00
+  4Hour end+lim5: n=5 12-25 04:00..2026-12-25 20:00 AFTEREND
+  4Hour win+lim5: n=5 12-23 16:00..2026-12-24 08:00
+  6Hour limit20: n=20 12-21 18:00..2026-12-26 12:00
+  6Hour window12: n=14 12-22 06:00..2026-12-25 12:00 AFTEREND
+  6Hour start+lim5: n=5 12-22 06:00..2026-12-23 06:00
+  6Hour end+lim5: n=5 12-24 12:00..2026-12-25 12:00 AFTEREND
+  6Hour win+lim5: n=5 12-22 06:00..2026-12-23 06:00
+  8Hour limit20: n=20 12-20 00:00..2026-12-26 08:00
+  8Hour window12: n=14 12-20 16:00..2026-12-25 00:00 AFTEREND
+  8Hour start+lim5: n=5 12-20 16:00..2026-12-22 00:00
+  8Hour end+lim5: n=5 12-23 16:00..2026-12-25 00:00 AFTEREND
+  8Hour win+lim5: n=5 12-20 16:00..2026-12-22 00:00
+  12Hour limit20: n=20 12-17 00:00..2026-12-26 12:00
+  12Hour window12: n=14 12-18 00:00..2026-12-24 12:00 AFTEREND
+  12Hour start+lim5: n=5 12-18 00:00..2026-12-20 00:00
+  12Hour end+lim5: n=5 12-22 12:00..2026-12-24 12:00 AFTEREND
+  12Hour win+lim5: n=5 12-18 00:00..2026-12-20 00:00
+  1Day limit20: n=20 12-07 00:00..2026-12-26 00:00
+  1Day window12: n=14 12-09 00:00..2026-12-22 00:00 AFTEREND
+  1Day start+lim5: n=5 12-09 00:00..2026-12-13 00:00
+  1Day end+lim5: n=5 12-18 00:00..2026-12-22 00:00 AFTEREND
+  1Day win+lim5: n=5 12-09 00:00..2026-12-13 00:00
+  3Day limit20: GateApiException Gate error INVALID_PARAM_VALUE: Invalid request parameter `interval` value: 3d
+  1Week limit20: n=20 08-13 00:00..2026-12-24 00:00
+  1Week window12: n=14 08-27 00:00..2026-11-26 00:00 AFTEREND
+  1Week start+lim5: n=5 08-27 00:00..2026-09-24 00:00
+  1Week end+lim5: n=5 10-29 00:00..2026-11-26 00:00 AFTEREND
+  1Week win+lim5: n=5 08-27 00:00..2026-09-24 00:00
+  1Month limit20: NotSupportedException Gate does not keep bx-sampling:v2/month/1/last candles. It keeps 10 and 30 seconds, 1, 3, 5, 15 and 30 minutes, 1, 2, 4, 6, 8 and 
+
+== gate-Futures
+  1Minute limit20: n=20 12-26 11:55..2026-12-26 12:14
+  1Minute window12: n=14 12-26 11:57..2026-12-26 12:10 AFTEREND
+  1Minute start+lim5: n=5 12-26 11:57..2026-12-26 12:01
+  1Minute end+lim5: n=5 12-26 12:06..2026-12-26 12:10 AFTEREND
+  1Minute win+lim5: n=5 12-26 11:57..2026-12-26 12:01
+  5Minute limit20: n=20 12-26 10:35..2026-12-26 12:10
+  5Minute window12: n=14 12-26 10:45..2026-12-26 11:50 AFTEREND
+  5Minute start+lim5: n=5 12-26 10:45..2026-12-26 11:05
+  5Minute end+lim5: n=5 12-26 11:30..2026-12-26 11:50 AFTEREND
+  5Minute win+lim5: n=5 12-26 10:45..2026-12-26 11:05
+  30Minute limit20: n=20 12-26 02:30..2026-12-26 12:00
+  30Minute window12: n=14 12-26 03:30..2026-12-26 10:00 AFTEREND
+  30Minute start+lim5: n=5 12-26 03:30..2026-12-26 05:30
+  30Minute end+lim5: n=5 12-26 08:00..2026-12-26 10:00 AFTEREND
+  30Minute win+lim5: n=5 12-26 03:30..2026-12-26 05:30
+  1Hour limit20: n=20 12-25 17:00..2026-12-26 12:00
+  1Hour window12: n=14 12-25 19:00..2026-12-26 08:00 AFTEREND
+  1Hour start+lim5: n=5 12-25 19:00..2026-12-25 23:00
+  1Hour end+lim5: n=5 12-26 04:00..2026-12-26 08:00 AFTEREND
+  1Hour win+lim5: n=5 12-25 19:00..2026-12-25 23:00
+  2Hour limit20: n=20 12-24 22:00..2026-12-26 12:00
+  2Hour window12: n=14 12-25 02:00..2026-12-26 04:00 AFTEREND
+  2Hour start+lim5: n=5 12-25 02:00..2026-12-25 10:00
+  2Hour end+lim5: n=5 12-25 20:00..2026-12-26 04:00 AFTEREND
+  2Hour win+lim5: n=5 12-25 02:00..2026-12-25 10:00
+  4Hour limit20: n=20 12-23 08:00..2026-12-26 12:00
+  4Hour window12: n=14 12-23 16:00..2026-12-25 20:00 AFTEREND
+  4Hour start+lim5: n=5 12-23 16:00..2026-12-24 08:00
+  4Hour end+lim5: n=5 12-25 04:00..2026-12-25 20:00 AFTEREND
+  4Hour win+lim5: n=5 12-23 16:00..2026-12-24 08:00
+  6Hour limit20: n=20 12-21 18:00..2026-12-26 12:00
+  6Hour window12: n=14 12-22 06:00..2026-12-25 12:00 AFTEREND
+  6Hour start+lim5: n=5 12-22 06:00..2026-12-23 06:00
+  6Hour end+lim5: n=5 12-24 12:00..2026-12-25 12:00 AFTEREND
+  6Hour win+lim5: n=5 12-22 06:00..2026-12-23 06:00
+  8Hour limit20: n=20 12-20 00:00..2026-12-26 08:00
+  8Hour window12: n=14 12-20 16:00..2026-12-25 00:00 AFTEREND
+  8Hour start+lim5: n=5 12-20 16:00..2026-12-22 00:00
+  8Hour end+lim5: n=5 12-23 16:00..2026-12-25 00:00 AFTEREND
+  8Hour win+lim5: n=5 12-20 16:00..2026-12-22 00:00
+  12Hour limit20: n=20 12-17 00:00..2026-12-26 12:00
+  12Hour window12: n=14 12-18 00:00..2026-12-24 12:00 AFTEREND
+  12Hour start+lim5: n=5 12-18 00:00..2026-12-20 00:00
+  12Hour end+lim5: n=5 12-22 12:00..2026-12-24 12:00 AFTEREND
+  12Hour win+lim5: n=5 12-18 00:00..2026-12-20 00:00
+  1Day limit20: n=20 12-07 00:00..2026-12-26 00:00
+  1Day window12: n=14 12-09 00:00..2026-12-22 00:00 AFTEREND
+  1Day start+lim5: n=5 12-09 00:00..2026-12-13 00:00
+  1Day end+lim5: n=5 12-18 00:00..2026-12-22 00:00 AFTEREND
+  1Day win+lim5: n=5 12-09 00:00..2026-12-13 00:00
+  3Day limit20: n=20 10-28 00:00..2026-12-24 00:00
+  3Day window12: n=14 11-03 00:00..2026-12-12 00:00 AFTEREND
+  3Day start+lim5: n=5 11-03 00:00..2026-11-15 00:00
+  3Day end+lim5: n=5 11-30 00:00..2026-12-12 00:00 AFTEREND
+  3Day win+lim5: n=5 11-03 00:00..2026-11-15 00:00
+  1Week limit20: n=20 08-13 00:00..2026-12-24 00:00
+  1Week window12: n=14 08-27 00:00..2026-11-26 00:00 AFTEREND
+  1Week start+lim5: n=5 08-27 00:00..2026-09-24 00:00
+  1Week end+lim5: n=5 10-29 00:00..2026-11-26 00:00 AFTEREND
+  1Week win+lim5: n=5 08-27 00:00..2026-09-24 00:00
+  1Month limit20: NotSupportedException Gate does not keep bx-sampling:v2/month/1/last candles. It keeps 10 and 30 seconds, 1, 3, 5, 15 and 30 minutes, 1, 2, 4, 6, 8 and 

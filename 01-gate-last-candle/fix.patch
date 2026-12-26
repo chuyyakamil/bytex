@@ -1,0 +1,28 @@
+From b3f7a2cdf7f4c984712271e39edebab22a259a90 Mon Sep 17 00:00:00 2001
+From: chuyyakamil <chuyyakamil@users.noreply.github.com>
+Date: Sat, 26 Dec 2026 11:58:33 +0000
+Subject: [PATCH] fix(gate): ask for the whole of the last candle in a history
+ window
+
+---
+ src/Bytex.Adapters.Gate/GateHistory.cs | 4 +++-
+ 1 file changed, 3 insertions(+), 1 deletion(-)
+
+diff --git a/src/Bytex.Adapters.Gate/GateHistory.cs b/src/Bytex.Adapters.Gate/GateHistory.cs
+index 4d8b5c8..5afeb05 100644
+--- a/src/Bytex.Adapters.Gate/GateHistory.cs
++++ b/src/Bytex.Adapters.Gate/GateHistory.cs
+@@ -159,7 +159,9 @@ public static class GateHistory
+         while (cursor <= lastOpenSeconds)
+         {
+             long windowEnd = Math.Min(lastOpenSeconds, cursor + (span * intervalSeconds));
+-            JsonElement data = await CandlesAsync(http, candleSeries, cursor, windowEnd, ct).ConfigureAwait(false);
++            // A derivative candle opening at `to` comes back empty, and a longer delivery one without its part after `to`.
++            long to = spot ? windowEnd : windowEnd - (windowEnd % intervalSeconds) + intervalSeconds - 1;
++            JsonElement data = await CandlesAsync(http, candleSeries, cursor, to, ct).ConfigureAwait(false);
+             foreach (JsonElement row in data.EnumerateArray())
+             {
+                 long openSeconds = spot ? row[0].LongValue() : row.Long("t");
+-- 
+2.43.0
+

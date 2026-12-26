@@ -1,0 +1,39 @@
+BinanceDataClient against the live venue, connection notes only.
+All three runs: 4 instruments per client, quotes, trades, 1m bars, book deltas, mark, index and funding (spot refuses the last three).
+
+# 0cc833d, no fix
+== binance-Spot
+instruments 1389 picked BTCUSDT,CYPHBUSDT,LTCUSD1,SHIBUSDC
+ note x3 connected
+ note x1 12:02:38 disconnected Server closed connection: PolicyViolation Too many requests
+ note x1 12:02:42 disconnected Server closed connection: PolicyViolation Too many requests
+== binance-CoinMFutures
+instruments 30 picked BTCUSD_PERP,DOGEUSD_PERP,LTCUSD_PERP,UNIUSD_PERP
+ note x2 connected
+ note x1 12:02:36 disconnected Server closed connection: PolicyViolation Too many requests
+== binance-UsdMFutures
+instruments 838 picked BTCUSDT-PERP,CRWDUSDT-PERP,KSTRUSDT-PERP,SIRENUSDT-PERP
+ note x1 connected
+
+# with fix.patch
+== binance-Spot
+instruments 1389 picked BTCUSDT,CYPHBUSDT,LTCUSD1,SHIBUSDC
+ note x1 connected
+== binance-CoinMFutures
+instruments 30 picked BTCUSD_PERP,DOGEUSD_PERP,LTCUSD_PERP,UNIUSD_PERP
+ note x1 connected
+== binance-UsdMFutures
+instruments 838 picked BTCUSDT-PERP,CRWDUSDT-PERP,KSTRUSDT-PERP,SIRENUSDT-PERP
+ note x2 connected
+ note x1 12:14:10 disconnected The remote party closed the WebSocket connection without completing the close handshake.
+
+# with fix.patch
+== binance-Spot
+instruments 1389 picked BTCUSDT,CYPHBUSDT,LTCUSD1,SHIBUSDC
+ note x1 connected
+== binance-CoinMFutures
+instruments 30 picked BTCUSD_PERP,DOGEUSD_PERP,LTCUSD_PERP,UNIUSD_PERP
+ note x1 connected
+== binance-UsdMFutures
+instruments 838 picked BTCUSDT-PERP,CRWDUSDT-PERP,KSTRUSDT-PERP,SIRENUSDT-PERP
+ note x1 connected

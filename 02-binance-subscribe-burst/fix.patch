@@ -1,0 +1,51 @@
+From 1f79c1f6e0a756f5162f07460ba9eaf6fab52d60 Mon Sep 17 00:00:00 2001
+From: chuyyakamil <chuyyakamil@users.noreply.github.com>
+Date: Sat, 26 Dec 2026 12:12:10 +0000
+Subject: [PATCH] fix(binance): keep outgoing messages inside the venue limit
+
+---
+ src/Bytex.Adapters.Binance/BinanceDataClient.cs | 5 ++++-
+ src/Bytex.Live/Network/WebSocketClient.cs       | 4 ++++
+ 2 files changed, 8 insertions(+), 1 deletion(-)
+
+diff --git a/src/Bytex.Adapters.Binance/BinanceDataClient.cs b/src/Bytex.Adapters.Binance/BinanceDataClient.cs
+index 012eada..8692c75 100644
+--- a/src/Bytex.Adapters.Binance/BinanceDataClient.cs
++++ b/src/Bytex.Adapters.Binance/BinanceDataClient.cs
+@@ -78,7 +78,10 @@ public sealed class BinanceDataClient : DataClientBase
+         NotifyConnected();
+     }
+ 
+-    private WebSocketClient CreateSocket(string url, bool market) => new(new WebSocketClientConfig { Url = new Uri(url) }, Log)
++    // Spot takes 5 incoming messages a second, pings included, and futures 10. Going over closes the connection.
++    private static readonly TimeSpan _sendInterval = TimeSpan.FromMilliseconds(250);
++
++    private WebSocketClient CreateSocket(string url, bool market) => new(new WebSocketClientConfig { Url = new Uri(url), MinSendInterval = _sendInterval }, Log)
+     {
+         OnText = HandleMessageAsync,
+         OnConnected = async isReconnect =>
+diff --git a/src/Bytex.Live/Network/WebSocketClient.cs b/src/Bytex.Live/Network/WebSocketClient.cs
+index bc4dd83..042bca8 100644
+--- a/src/Bytex.Live/Network/WebSocketClient.cs
++++ b/src/Bytex.Live/Network/WebSocketClient.cs
+@@ -27,6 +27,9 @@ public sealed record WebSocketClientConfig
+     /// <summary>Text to send as an application-level ping; null uses the WebSocket ping frame only.</summary>
+     public string? PingMessage { get; init; }
+ 
++    /// <summary>Shortest time between two outgoing messages, for a venue that limits them; zero sends at once.</summary>
++    public TimeSpan MinSendInterval { get; init; } = TimeSpan.Zero;
++
+     public int ReceiveBufferSize { get; init; } = 64 * 1024;
+ 
+     public IReadOnlyDictionary<string, string> Headers { get; init; } = new Dictionary<string, string>();
+@@ -188,6 +191,7 @@ public sealed class WebSocketClient : IAsyncDisposable
+                     if (await send(frame.Payload, frame.Type, ct).ConfigureAwait(false))
+                     {
+                         outgoing.TryRead(out _);
++                        if (_config.MinSendInterval > TimeSpan.Zero) { await Task.Delay(_config.MinSendInterval, ct).ConfigureAwait(false); }
+                         continue;
+                     }
+                 }
+-- 
+2.43.0
+

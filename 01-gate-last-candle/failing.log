@@ -1,0 +1,23 @@
+Test run for tests/Bytex.Adapters.Tests/bin/Debug/net10.0/Bytex.Adapters.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+[xUnit.net 00:00:01.80]     Bytex.Adapters.Tests.Gate.GateHistoryTests.A_candle_opening_on_a_page_boundary_keeps_its_trades [FAIL]
+[xUnit.net 00:00:01.85]     Bytex.Adapters.Tests.Gate.GateHistoryTests.A_closed_delivery_candle_is_whole_when_the_window_ends_inside_it [FAIL]
+  Failed Bytex.Adapters.Tests.Gate.GateHistoryTests.A_candle_opening_on_a_page_boundary_keeps_its_trades [439 ms]
+  Error Message:
+   Assert.Empty() Failure: Collection was not empty
+Collection: [2026-09-27T00:45:00.0000000Z, 2026-09-27T17:27:00.0000000Z]
+  Stack Trace:
+     at Bytex.Adapters.Tests.Gate.GateHistoryTests.A_candle_opening_on_a_page_boundary_keeps_its_trades() in tests/Bytex.Adapters.Tests/Gate/GateHistoryTests.cs:line 380
+   at Bytex.Adapters.Tests.Gate.GateHistoryTests.A_candle_opening_on_a_page_boundary_keeps_its_trades() in tests/Bytex.Adapters.Tests/Gate/GateHistoryTests.cs:line 381
+--- End of stack trace from previous location ---
+  Failed Bytex.Adapters.Tests.Gate.GateHistoryTests.A_closed_delivery_candle_is_whole_when_the_window_ends_inside_it [22 ms]
+  Error Message:
+   Assert.Equal() Failure: Values differ
+Expected: 49014.5
+Actual:   48427.6
+  Stack Trace:
+     at Bytex.Adapters.Tests.Gate.GateHistoryTests.A_closed_delivery_candle_is_whole_when_the_window_ends_inside_it() in tests/Bytex.Adapters.Tests/Gate/GateHistoryTests.cs:line 442
+   at Bytex.Adapters.Tests.Gate.GateHistoryTests.A_closed_delivery_candle_is_whole_when_the_window_ends_inside_it() in tests/Bytex.Adapters.Tests/Gate/GateHistoryTests.cs:line 444
+--- End of stack trace from previous location ---
+
+Failed!  - Failed:     2, Passed:     0, Skipped:     0, Total:     2, Duration: 524 ms - Bytex.Adapters.Tests.dll (net10.0)

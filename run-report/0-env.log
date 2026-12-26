@@ -1,0 +1,7 @@
+$ dotnet --version; . /etc/os-release; echo $PRETTY_NAME; uname -srm; git status --short | wc -l
+start 2026-12-26T11:39:03Z
+10.0.405
+Ubuntu 24.04.5 LTS
+Linux 6.8.0-155-generic x86_64
+0
+exit=0 elapsed=0s end 2026-12-26T11:39:03Z

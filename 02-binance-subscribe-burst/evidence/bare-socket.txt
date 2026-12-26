@@ -1,0 +1,23 @@
+Bare WebSocket, N single-stream SUBSCRIBE messages. Columns: url, N, gap in ms, result.
+
+Run ending 2026-12-26T12:09:23.792Z
+wss://dstream.binance.com/stream 16 0 CLOSED 1008 Too many requests acks 10 7431 ms
+wss://stream.binance.com:9443/stream 8 0 open after 9s, acks 5
+wss://stream.binance.com:9443/stream 5 0 open after 9s, acks 5
+wss://stream.binance.com:9443/stream 16 0 open after 9s, acks 5
+wss://fstream.binance.com/public/stream 16 0 open after 9s, acks 15
+wss://stream.binance.com:9443/stream 16 250 open after 9s, acks 16
+
+Run ending 2026-12-26T12:10:25.260Z (same script, 60 s in place of 9 s)
+wss://stream.binance.com:9443/stream 16 0 CLOSED 1008 Too many requests acks 5 10784 ms
+wss://dstream.binance.com/stream 16 0 CLOSED 1008 Too many requests acks 10 11965 ms
+wss://dstream.binance.com/stream 16 250 CLOSED 1006  acks 16 21047 ms
+
+Script of the first run (node):
+
+const [,,url,n,gap]=process.argv; const S=['btcusdt','ethusdt','ltcusdt','xrpusdt'].flatMap(s=>['bookTicker','trade','kline_1m','depth@100ms'].map(k=>s+'@'+k)).slice(0,+n);
+const ws=new WebSocket(url); const t0=Date.now(); let acks=0;
+ws.onopen=async()=>{let i=0;for(const s of S){ws.send(JSON.stringify({method:'SUBSCRIBE',params:[s],id:++i}));if(+gap)await new Promise(r=>setTimeout(r,+gap))}};
+ws.onmessage=m=>{if(m.data.includes('"result":null'))acks++};
+ws.onclose=e=>{console.log(url,n,gap,'CLOSED',e.code,e.reason,'acks',acks,Date.now()-t0,'ms');process.exit()};
+setTimeout(()=>{console.log(url,n,gap,'open after 9s, acks',acks);process.exit()},9000);
