@@ -1,0 +1,482 @@
+11:43:39.682 info: Bytex.Live.Control.NodeControlServer[0] Control channel gate-b listening on /tmp/bytex-gate-b.sock
+11:43:39.725 info: Bytex.Core.Engines.MarketDataService[0] Registered data client GATE
+11:43:39.792 info: Bytex.Core.Engines.OrderCoordinator[0] Registered execution client GATE-SANDBOX for GATE
+11:43:39.824 info: Bytex.Live.Control.NodeControlServer[0] Control channel gate-b connected
+11:43:39.893 info: Bytex.Core.Trading.ModuleHost[0] Registered strategy EmaCross-001
+11:43:39.894 info: Bytex.Live.TradingNode[0] Starting trading node SANDBOX-001 (Sandbox)
+11:43:42.826 info: Bytex.Adapters.Gate.GateDataClient[0] WebSocket connected to wss://api.gateio.ws/ws/v4/
+11:43:42.828 info: Bytex.Core.Engines.MarketDataService[0] Data client GATE connected
+11:43:42.854 info: Bytex.Live.Sandbox.SandboxExecutionClient[0] Asked GATE for the book of bx-market:v2/GATE/BTC_USDT: this node's paper venue matches against it
+11:43:42.871 info: Bytex.Core.Portfolios.Portfolio[0] Initialized account CashAccount(id=GATE-SANDBOX, type=Cash, base=None, balances=[100000.00000000 USDT, 1.00000000 BTC])
+11:43:42.896 info: Bytex.Core.Engines.OrderCoordinator[0] Execution client GATE-SANDBOX connected
+11:43:42.897 info: Bytex.Core.TradingRuntime.TradingRuntime[0] Starting tradingRuntime SANDBOX-001 (Sandbox, instance 1ba0097a7ede458890f7eb724f6ca320)
+11:43:42.922 info: Bytex.Core.TradingRuntime.TradingRuntime[0] TradingRuntime SANDBOX-001 running
+11:43:42.923 info: Bytex.Live.TradingNode[0] Trading node SANDBOX-001 running with 1 strategies
+11:43:47.822 warn: Bytex.Live.Control.NodeControlServer[0] Control channel: add-strategy from <parent>/tools/observer/strategy.json
+11:43:47.850 info: Bytex.Core.Trading.ModuleHost[0] Registered strategy BarObserver-001
+11:43:47.850 warn: Bytex.Live.Control.NodeController[0] Strategy BarObserver-001 added while the node runs; it is not started yet
+11:43:49.819 warn: Bytex.Live.Control.NodeControlServer[0] Control channel: start-strategy BarObserver-001
+11:43:49.849 warn: Bytex.Live.Control.NodeController[0] Strategy BarObserver-001 started while the node runs
+11:44:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 1417 processed, orders open 0, positions open 0, data 1394, events 1
+11:45:00.005 info: BarObserverPlugin.BarObserver[0] Bar 1798285500000000000 O 49262.4 H 49266.4 L 49254.7 C 49254.7 V 5.378997 | quote 49257.1/49257.2 at 1798285499282000000, 885 quotes so far
+11:45:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 3096 processed, orders open 0, positions open 0, data 3059, events 1
+11:45:59.999 info: BarObserverPlugin.BarObserver[0] Bar 1798285560000000000 O 49257.2 H 49267.1 L 49240.5 C 49266.7 V 3.615297 | quote 49266.7/49266.8 at 1798285559692000000, 1764 quotes so far
+11:46:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 4652 processed, orders open 0, positions open 0, data 4601, events 1
+11:47:00.001 info: BarObserverPlugin.BarObserver[0] Bar 1798285620000000000 O 49266.8 H 49306.9 L 49266.8 C 49306.9 V 5.123577 | quote 49306.8/49306.9 at 1798285619750000000, 2716 quotes so far
+11:47:42.922 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 6336 processed, orders open 0, positions open 0, data 6271, events 1
+11:48:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798285680000000000 O 49306.8 H 49329.3 L 49300.6 C 49312.7 V 5.792753 | quote 49312.6/49312.7 at 1798285679686000000, 3650 quotes so far
+11:48:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 7979 processed, orders open 0, positions open 0, data 7900, events 1
+11:49:00.001 info: BarObserverPlugin.BarObserver[0] Bar 1798285740000000000 O 49312.7 H 49323.8 L 49301.0 C 49301.0 V 4.232305 | quote 49301.0/49301.1 at 1798285739674000000, 4568 quotes so far
+11:49:42.924 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 9432 processed, orders open 0, positions open 0, data 9339, events 1
+11:50:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798285800000000000 O 49301.0 H 49312.6 L 49289.3 C 49289.3 V 1.396085 | quote 49287.8/49287.9 at 1798285799734000000, 5358 quotes so far
+11:50:42.925 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 10869 processed, orders open 0, positions open 0, data 10762, events 1
+11:51:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798285860000000000 O 49287.8 H 49287.9 L 49270.9 C 49282.3 V 0.804412 | quote 49282.2/49282.3 at 1798285859722000000, 6148 quotes so far
+11:51:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 12543 processed, orders open 0, positions open 0, data 12422, events 1
+11:52:00.002 info: BarObserverPlugin.BarObserver[0] Bar 1798285920000000000 O 49282.2 H 49293.7 L 49268.2 C 49286.0 V 5.179523 | quote 49285.9/49286.0 at 1798285919707000000, 7069 quotes so far
+11:52:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 14180 processed, orders open 0, positions open 0, data 14045, events 1
+11:53:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798285980000000000 O 49286.0 H 49305.9 L 49280.4 C 49295.0 V 6.573004 | quote 49294.9/49295.0 at 1798285979746000000, 8001 quotes so far
+11:53:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 15776 processed, orders open 0, positions open 0, data 15627, events 1
+11:53:59.999 info: BarObserverPlugin.BarObserver[0] Bar 1798286040000000000 O 49294.9 H 49305.5 L 49289.9 C 49303.5 V 4.613321 | quote 49297.5/49297.6 at 1798286039725000000, 8822 quotes so far
+11:54:42.924 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 17218 processed, orders open 0, positions open 0, data 17055, events 1
+11:55:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798286100000000000 O 49297.5 H 49297.6 L 49283.0 C 49289.9 V 4.623840 | quote 49289.8/49289.9 at 1798286099746000000, 9603 quotes so far
+11:55:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 18699 processed, orders open 0, positions open 0, data 18522, events 1
+11:56:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798286160000000000 O 49289.9 H 49298.2 L 49282.1 C 49282.1 V 5.223879 | quote 49281.8/49281.9 at 1798286159705000000, 10407 quotes so far
+11:56:42.924 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 20094 processed, orders open 0, positions open 0, data 19903, events 1
+11:57:00.098 info: Bytex.Core.Engines.OrderCoordinator[0] OrderSubmitted(O-20261226-115700-001-001-1)
+11:57:00.154 info: Bytex.Core.Engines.OrderCoordinator[0] OrderAccepted(O-20261226-115700-001-001-1)
+11:57:00.234 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-115700-001-001-1, Buy 0.010000 @ 49277.1, commission=0.98554200 USDT, Taker)
+11:57:00.266 info: Bytex.Examples.Strategies.EmaCross[0] Filled Buy 0.010000 @ 49277.1 (Taker)
+11:57:00.282 info: BarObserverPlugin.BarObserver[0] Bar 1798286220000000000 O 49281.9 H 49286.9 L 49277.0 C 49277.0 V 5.401429 | quote 49277.0/49277.1 at 1798286219726000000, 11094 quotes so far
+11:57:42.924 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 21476 processed, orders open 0, positions open 1, data 21271, events 6
+11:58:00.003 info: BarObserverPlugin.BarObserver[0] Bar 1798286280000000000 O 49277.1 H 49293.3 L 49277.0 C 49286.9 V 6.889924 | quote 49286.9/49287.0 at 1798286279781000000, 11812 quotes so far
+11:58:42.924 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 22904 processed, orders open 0, positions open 1, data 22685, events 6
+11:59:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798286340000000000 O 49286.9 H 49298.2 L 49282.3 C 49298.2 V 6.368119 | quote 49298.1/49298.2 at 1798286339647000000, 12558 quotes so far
+11:59:42.922 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 24257 processed, orders open 0, positions open 1, data 24024, events 6
+12:00:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798286400000000000 O 49298.2 H 49301.6 L 49284.7 C 49284.7 V 4.578794 | quote 49283.8/49283.9 at 1798286399628000000, 13291 quotes so far
+12:00:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 25742 processed, orders open 0, positions open 1, data 25495, events 6
+12:01:00.005 info: Bytex.Core.Engines.OrderCoordinator[0] OrderSubmitted(O-20261226-120100-001-001-2)
+12:01:00.006 info: Bytex.Core.Engines.OrderCoordinator[0] OrderAccepted(O-20261226-120100-001-001-2)
+12:01:00.013 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-120100-001-001-2, Sell 0.010000 @ 49268.2, commission=0.98536400 USDT, Taker)
+12:01:00.013 info: Bytex.Examples.Strategies.EmaCross[0] Filled Sell 0.010000 @ 49268.2 (Taker)
+12:01:00.014 info: BarObserverPlugin.BarObserver[0] Bar 1798286460000000000 O 49283.9 H 49289.5 L 49268.7 C 49268.7 V 4.280524 | quote 49268.2/49268.3 at 1798286459684000000, 14119 quotes so far
+12:01:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 27279 processed, orders open 0, positions open 0, data 27018, events 10
+12:02:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798286520000000000 O 49268.3 H 49281.3 L 49251.4 C 49253.9 V 5.769896 | quote 49253.9/49254.0 at 1798286519747000000, 14972 quotes so far
+12:02:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 28895 processed, orders open 0, positions open 0, data 28620, events 10
+12:03:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798286580000000000 O 49254.0 H 49280.6 L 49254.0 C 49269.9 V 6.828145 | quote 49269.8/49269.9 at 1798286579705000000, 15821 quotes so far
+12:03:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 30370 processed, orders open 0, positions open 0, data 30081, events 10
+12:04:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798286640000000000 O 49272.3 H 49296.2 L 49272.3 C 49278.6 V 5.615881 | quote 49278.5/49278.6 at 1798286639706000000, 16629 quotes so far
+12:04:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 31907 processed, orders open 0, positions open 0, data 31604, events 10
+12:05:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderSubmitted(O-20261226-120500-001-001-3)
+12:05:00.001 info: Bytex.Core.Engines.OrderCoordinator[0] OrderAccepted(O-20261226-120500-001-001-3)
+12:05:00.001 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-120500-001-001-3, Buy 0.010000 @ 49312.6, commission=0.98625200 USDT, Taker)
+12:05:00.001 info: Bytex.Examples.Strategies.EmaCross[0] Filled Buy 0.010000 @ 49312.6 (Taker)
+12:05:00.001 info: BarObserverPlugin.BarObserver[0] Bar 1798286700000000000 O 49278.6 H 49312.5 L 49278.6 C 49312.2 V 0.044802 | quote 49312.5/49312.6 at 1798286699766000000, 17503 quotes so far
+12:05:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 33394 processed, orders open 0, positions open 1, data 33077, events 15
+12:05:59.999 info: BarObserverPlugin.BarObserver[0] Bar 1798286760000000000 O 49312.6 H 49323.6 L 49309.6 C 49321.7 V 4.505285 | quote 49321.6/49321.7 at 1798286759725000000, 18321 quotes so far
+12:06:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 35197 processed, orders open 0, positions open 1, data 34866, events 15
+12:07:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798286820000000000 O 49321.7 H 49363.9 L 49321.7 C 49357.7 V 5.639908 | quote 49357.6/49357.7 at 1798286819624000000, 19391 quotes so far
+12:07:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 36828 processed, orders open 0, positions open 1, data 36483, events 15
+12:08:00.001 info: BarObserverPlugin.BarObserver[0] Bar 1798286880000000000 O 49357.6 H 49357.6 L 49312.5 C 49312.5 V 4.665129 | quote 49312.5/49312.6 at 1798286879716000000, 20321 quotes so far
+12:08:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 38350 processed, orders open 0, positions open 1, data 37991, events 15
+12:08:59.999 info: BarObserverPlugin.BarObserver[0] Bar 1798286940000000000 O 49312.5 H 49321.3 L 49305.2 C 49305.2 V 7.621510 | quote 49305.2/49305.3 at 1798286939655000000, 21168 quotes so far
+12:09:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 39492 processed, orders open 0, positions open 1, data 39119, events 15
+12:10:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798287000000000000 O 49305.2 H 49311.2 L 49303.6 C 49311.1 V 3.316712 | quote 49311.1/49311.2 at 1798286981587000000, 21712 quotes so far
+12:10:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 40423 processed, orders open 0, positions open 1, data 40036, events 15
+12:11:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798287060000000000 O 49311.1 H 49311.1 L 49308.2 C 49308.3 V 0.115291 | quote 49311.1/49311.2 at 1798287015147000000, 22119 quotes so far
+12:11:42.922 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 41169 processed, orders open 0, positions open 1, data 40768, events 15
+12:11:59.999 info: BarObserverPlugin.BarObserver[0] Bar 1798287120000000000 O 49311.2 H 49311.2 L 49296.1 C 49296.1 V 1.551040 | quote 49296.1/49296.2 at 1798287056895000000, 22649 quotes so far
+12:12:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 42777 processed, orders open 0, positions open 1, data 42362, events 15
+12:13:00.003 info: BarObserverPlugin.BarObserver[0] Bar 1798287180000000000 O 49296.1 H 49300.3 L 49290.0 C 49290.1 V 6.089543 | quote 49290.0/49290.1 at 1798287131752000000, 23542 quotes so far
+12:13:42.922 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 44781 processed, orders open 0, positions open 1, data 44352, events 15
+12:14:00.006 info: Bytex.Core.Engines.OrderCoordinator[0] OrderSubmitted(O-20261226-121400-001-001-4)
+12:14:00.008 info: Bytex.Core.Engines.OrderCoordinator[0] OrderAccepted(O-20261226-121400-001-001-4)
+12:14:00.010 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-121400-001-001-4, Sell 0.010000 @ 49274.7, commission=0.98549400 USDT, Taker)
+12:14:00.010 info: Bytex.Examples.Strategies.EmaCross[0] Filled Sell 0.010000 @ 49274.7 (Taker)
+12:14:00.010 info: BarObserverPlugin.BarObserver[0] Bar 1798287240000000000 O 49290.0 H 49290.1 L 49248.1 C 49274.8 V 6.982134 | quote 49274.7/49274.8 at 1798287208446000000, 24615 quotes so far
+12:14:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 47179 processed, orders open 0, positions open 0, data 46736, events 19
+12:15:00.001 info: BarObserverPlugin.BarObserver[0] Bar 1798287300000000000 O 49274.7 H 49274.8 L 49204.6 C 49222.3 V 5.831100 | quote 49222.3/49222.4 at 1798287299741000000, 25976 quotes so far
+12:15:42.922 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 49225 processed, orders open 0, positions open 0, data 48768, events 19
+12:16:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798287360000000000 O 49222.4 H 49231.4 L 49201.3 C 49220.2 V 6.119665 | quote 49220.9/49221.0 at 1798287359764000000, 27182 quotes so far
+12:16:42.922 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 51262 processed, orders open 0, positions open 0, data 50791, events 19
+12:16:59.998 info: BarObserverPlugin.BarObserver[0] Bar 1798287420000000000 O 49221.0 H 49259.4 L 49212.6 C 49259.4 V 6.792387 | quote 49259.3/49259.4 at 1798287419805000000, 28423 quotes so far
+12:17:42.924 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 53192 processed, orders open 0, positions open 0, data 52707, events 19
+12:18:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798287480000000000 O 49259.4 H 49262.5 L 49251.2 C 49262.5 V 7.030005 | quote 49262.4/49262.5 at 1798287479647000000, 29290 quotes so far
+12:18:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 54968 processed, orders open 0, positions open 0, data 54469, events 19
+12:19:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798287540000000000 O 49262.4 H 49262.4 L 49193.2 C 49208.1 V 9.491326 | quote 49209.5/49209.6 at 1798287539757000000, 30368 quotes so far
+12:19:42.922 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 56671 processed, orders open 0, positions open 0, data 56158, events 19
+12:20:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798287600000000000 O 49209.6 H 49239.5 L 49209.6 C 49239.5 V 0.290646 | quote 49239.5/49239.6 at 1798287599734000000, 31297 quotes so far
+12:20:42.924 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 58053 processed, orders open 0, positions open 0, data 57526, events 19
+12:20:59.999 info: BarObserverPlugin.BarObserver[0] Bar 1798287660000000000 O 49239.6 H 49252.1 L 49239.6 C 49252.1 V 1.853004 | quote 49252.0/49252.1 at 1798287659762000000, 32061 quotes so far
+12:21:42.922 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 59562 processed, orders open 0, positions open 0, data 59021, events 19
+12:22:00.001 info: BarObserverPlugin.BarObserver[0] Bar 1798287720000000000 O 49252.1 H 49252.1 L 49236.8 C 49249.0 V 9.889095 | quote 49248.9/49249.0 at 1798287719639000000, 32879 quotes so far
+12:22:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 61169 processed, orders open 0, positions open 0, data 60614, events 19
+12:22:59.999 info: BarObserverPlugin.BarObserver[0] Bar 1798287780000000000 O 49249.0 H 49269.8 L 49248.9 C 49250.6 V 5.456897 | quote 49252.4/49252.5 at 1798287779728000000, 33730 quotes so far
+12:23:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 62637 processed, orders open 0, positions open 0, data 62068, events 19
+12:23:59.999 info: BarObserverPlugin.BarObserver[0] Bar 1798287840000000000 O 49256.2 H 49267.2 L 49249.3 C 49261.2 V 5.017577 | quote 49261.2/49261.3 at 1798287839740000000, 34574 quotes so far
+12:24:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 64191 processed, orders open 0, positions open 0, data 63608, events 19
+12:25:00.001 info: BarObserverPlugin.BarObserver[0] Bar 1798287900000000000 O 49261.3 H 49271.7 L 49250.5 C 49250.6 V 7.018969 | quote 49250.5/49250.6 at 1798287899601000000, 35474 quotes so far
+12:25:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 65842 processed, orders open 0, positions open 0, data 65245, events 19
+12:25:59.999 info: BarObserverPlugin.BarObserver[0] Bar 1798287960000000000 O 49250.6 H 49277.3 L 49250.6 C 49271.8 V 3.510003 | quote 49271.7/49271.8 at 1798287959746000000, 36363 quotes so far
+12:26:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 67323 processed, orders open 0, positions open 0, data 66712, events 19
+12:27:00.003 info: Bytex.Core.Engines.OrderCoordinator[0] OrderSubmitted(O-20261226-122700-001-001-5)
+12:27:00.003 info: Bytex.Core.Engines.OrderCoordinator[0] OrderAccepted(O-20261226-122700-001-001-5)
+12:27:00.011 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-122700-001-001-5, Buy 0.010000 @ 49272.5, commission=0.98545000 USDT, Taker)
+12:27:00.011 info: Bytex.Examples.Strategies.EmaCross[0] Filled Buy 0.010000 @ 49272.5 (Taker)
+12:27:00.011 info: BarObserverPlugin.BarObserver[0] Bar 1798288020000000000 O 49271.7 H 49282.1 L 49269.8 C 49272.5 V 7.270133 | quote 49272.4/49272.5 at 1798288019778000000, 37152 quotes so far
+12:27:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 68706 processed, orders open 0, positions open 1, data 68081, events 24
+12:28:00.001 info: BarObserverPlugin.BarObserver[0] Bar 1798288080000000000 O 49272.4 H 49283.3 L 49259.4 C 49259.4 V 7.333920 | quote 49258.4/49258.5 at 1798288079685000000, 37893 quotes so far
+12:28:42.922 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 70098 processed, orders open 0, positions open 1, data 69459, events 24
+12:29:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798288140000000000 O 49258.1 H 49269.2 L 49253.6 C 49269.2 V 4.908381 | quote 49269.1/49269.2 at 1798288139746000000, 38696 quotes so far
+12:29:42.922 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 71579 processed, orders open 0, positions open 1, data 70926, events 24
+12:30:00.001 info: BarObserverPlugin.BarObserver[0] Bar 1798288200000000000 O 49269.2 H 49269.8 L 49264.2 C 49264.2 V 0.028618 | quote 49264.1/49264.2 at 1798288199682000000, 39405 quotes so far
+12:30:42.922 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 73047 processed, orders open 0, positions open 1, data 72380, events 24
+12:31:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798288260000000000 O 49264.2 H 49264.2 L 49238.5 C 49254.3 V 0.115983 | quote 49254.2/49254.3 at 1798288259673000000, 40258 quotes so far
+12:31:42.925 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 74571 processed, orders open 0, positions open 1, data 73890, events 24
+12:32:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderSubmitted(O-20261226-123200-001-001-6)
+12:32:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderAccepted(O-20261226-123200-001-001-6)
+12:32:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-123200-001-001-6, Sell 0.010000 @ 49254.1, commission=0.98508200 USDT, Taker)
+12:32:00.001 info: Bytex.Examples.Strategies.EmaCross[0] Filled Sell 0.010000 @ 49254.1 (Taker)
+12:32:00.001 info: BarObserverPlugin.BarObserver[0] Bar 1798288320000000000 O 49254.2 H 49254.2 L 49236.6 C 49254.2 V 3.071594 | quote 49254.1/49254.2 at 1798288319751000000, 41097 quotes so far
+12:32:42.922 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 76142 processed, orders open 0, positions open 0, data 75447, events 28
+12:32:59.999 info: BarObserverPlugin.BarObserver[0] Bar 1798288380000000000 O 49254.1 H 49268.7 L 49253.3 C 49255.8 V 3.376355 | quote 49255.8/49255.9 at 1798288379718000000, 41869 quotes so far
+12:33:42.926 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 77600 processed, orders open 0, positions open 0, data 76891, events 28
+12:34:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798288440000000000 O 49255.8 H 49255.8 L 49245.9 C 49254.3 V 4.262886 | quote 49254.3/49254.4 at 1798288439763000000, 42643 quotes so far
+12:34:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 79038 processed, orders open 0, positions open 0, data 78315, events 28
+12:35:00.003 info: Bytex.Core.Engines.OrderCoordinator[0] OrderSubmitted(O-20261226-123500-001-001-7)
+12:35:00.003 info: Bytex.Core.Engines.OrderCoordinator[0] OrderAccepted(O-20261226-123500-001-001-7)
+12:35:00.004 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-123500-001-001-7, Buy 0.010000 @ 49268.8, commission=0.98537600 USDT, Taker)
+12:35:00.004 info: Bytex.Examples.Strategies.EmaCross[0] Filled Buy 0.010000 @ 49268.8 (Taker)
+12:35:00.004 info: BarObserverPlugin.BarObserver[0] Bar 1798288500000000000 O 49254.4 H 49271.4 L 49254.3 C 49271.3 V 1.900972 | quote 49268.7/49268.8 at 1798288499665000000, 43424 quotes so far
+12:35:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 80396 processed, orders open 0, positions open 1, data 79659, events 33
+12:36:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798288560000000000 O 49268.8 H 49270.4 L 49264.6 C 49270.4 V 1.306859 | quote 49270.3/49270.4 at 1798288559688000000, 44147 quotes so far
+12:36:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 81834 processed, orders open 0, positions open 1, data 81083, events 33
+12:36:59.999 info: Bytex.Core.Engines.OrderCoordinator[0] OrderSubmitted(O-20261226-123659-001-001-8)
+12:37:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderAccepted(O-20261226-123659-001-001-8)
+12:37:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-123659-001-001-8, Sell 0.010000 @ 49239.9, commission=0.98479800 USDT, Taker)
+12:37:00.000 info: Bytex.Examples.Strategies.EmaCross[0] Filled Sell 0.010000 @ 49239.9 (Taker)
+12:37:00.002 info: BarObserverPlugin.BarObserver[0] Bar 1798288620000000000 O 49270.3 H 49270.4 L 49239.9 C 49239.9 V 4.204273 | quote 49239.9/49240.0 at 1798288619751000000, 44948 quotes so far
+12:37:42.926 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 83400 processed, orders open 0, positions open 0, data 82635, events 37
+12:37:59.999 info: BarObserverPlugin.BarObserver[0] Bar 1798288680000000000 O 49239.9 H 49240.7 L 49220.8 C 49227.9 V 4.095735 | quote 49227.8/49227.9 at 1798288679646000000, 45862 quotes so far
+12:38:42.922 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 84966 processed, orders open 0, positions open 0, data 84187, events 37
+12:39:00.001 info: BarObserverPlugin.BarObserver[0] Bar 1798288740000000000 O 49227.8 H 49232.2 L 49221.0 C 49224.2 V 3.488323 | quote 49224.2/49224.3 at 1798288739710000000, 46715 quotes so far
+12:39:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 86437 processed, orders open 0, positions open 0, data 85644, events 37
+12:40:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798288800000000000 O 49224.2 H 49246.7 L 49224.2 C 49241.8 V 1.986952 | quote 49234.9/49235.0 at 1798288799677000000, 47532 quotes so far
+12:40:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 87849 processed, orders open 0, positions open 0, data 87042, events 37
+12:41:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798288860000000000 O 49235.0 H 49256.9 L 49235.0 C 49256.9 V 0.727729 | quote 49256.8/49256.9 at 1798288859706000000, 48309 quotes so far
+12:41:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 89361 processed, orders open 0, positions open 0, data 88540, events 37
+12:42:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderSubmitted(O-20261226-124200-001-001-9)
+12:42:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderAccepted(O-20261226-124200-001-001-9)
+12:42:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-124200-001-001-9, Buy 0.010000 @ 49271.0, commission=0.98542000 USDT, Taker)
+12:42:00.001 info: Bytex.Examples.Strategies.EmaCross[0] Filled Buy 0.010000 @ 49271.0 (Taker)
+12:42:00.001 info: BarObserverPlugin.BarObserver[0] Bar 1798288920000000000 O 49256.9 H 49283.7 L 49248.1 C 49271.8 V 5.476967 | quote 49270.9/49271.0 at 1798288919720000000, 49171 quotes so far
+12:42:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 90853 processed, orders open 0, positions open 1, data 90018, events 42
+12:43:00.001 info: BarObserverPlugin.BarObserver[0] Bar 1798288980000000000 O 49270.9 H 49270.9 L 49254.9 C 49260.5 V 6.194332 | quote 49260.4/49260.5 at 1798288979637000000, 49974 quotes so far
+12:43:42.922 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 92365 processed, orders open 0, positions open 1, data 91516, events 42
+12:44:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798289040000000000 O 49260.4 H 49265.6 L 49259.2 C 49261.1 V 4.667195 | quote 49261.0/49261.1 at 1798289039746000000, 50778 quotes so far
+12:44:42.924 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 93730 processed, orders open 0, positions open 1, data 92867, events 42
+12:45:00.002 info: BarObserverPlugin.BarObserver[0] Bar 1798289100000000000 O 49261.0 H 49261.1 L 49250.5 C 49250.5 V 0.127956 | quote 49249.8/49249.9 at 1798289099737000000, 51468 quotes so far
+12:45:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 95179 processed, orders open 0, positions open 1, data 94302, events 42
+12:46:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderSubmitted(O-20261226-124600-001-001-10)
+12:46:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderAccepted(O-20261226-124600-001-001-10)
+12:46:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-124600-001-001-10, Sell 0.010000 @ 49240.3, commission=0.98480600 USDT, Taker)
+12:46:00.000 info: Bytex.Examples.Strategies.EmaCross[0] Filled Sell 0.010000 @ 49240.3 (Taker)
+12:46:00.001 info: BarObserverPlugin.BarObserver[0] Bar 1798289160000000000 O 49249.8 H 49258.1 L 49240.3 C 49240.3 V 1.557490 | quote 49240.3/49240.4 at 1798289159807000000, 52277 quotes so far
+12:46:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 96683 processed, orders open 0, positions open 0, data 95792, events 46
+12:47:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderSubmitted(O-20261226-124700-001-001-11)
+12:47:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderAccepted(O-20261226-124700-001-001-11)
+12:47:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-124700-001-001-11, Buy 0.010000 @ 49273.4, commission=0.98546800 USDT, Taker)
+12:47:00.000 info: Bytex.Examples.Strategies.EmaCross[0] Filled Buy 0.010000 @ 49273.4 (Taker)
+12:47:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798289220000000000 O 49240.4 H 49274.0 L 49240.4 C 49274.0 V 4.250154 | quote 49273.3/49273.4 at 1798289219748000000, 53122 quotes so far
+12:47:42.922 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 98243 processed, orders open 0, positions open 1, data 97338, events 51
+12:48:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798289280000000000 O 49273.4 H 49279.6 L 49257.6 C 49260.5 V 4.786701 | quote 49260.4/49260.5 at 1798289279763000000, 54012 quotes so far
+12:48:42.924 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 99736 processed, orders open 0, positions open 1, data 98817, events 51
+12:49:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798289340000000000 O 49260.5 H 49268.6 L 49254.5 C 49254.6 V 4.889887 | quote 49254.5/49254.6 at 1798289339806000000, 54769 quotes so far
+12:49:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 101080 processed, orders open 0, positions open 1, data 100147, events 51
+12:50:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderSubmitted(O-20261226-125000-001-001-12)
+12:50:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderAccepted(O-20261226-125000-001-001-12)
+12:50:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-125000-001-001-12, Sell 0.010000 @ 49235.7, commission=0.98471400 USDT, Taker)
+12:50:00.000 info: Bytex.Examples.Strategies.EmaCross[0] Filled Sell 0.010000 @ 49235.7 (Taker)
+12:50:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798289400000000000 O 49254.5 H 49254.5 L 49236.6 C 49236.6 V 1.963055 | quote 49235.7/49235.8 at 1798289399751000000, 55475 quotes so far
+12:50:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 102574 processed, orders open 0, positions open 0, data 101627, events 55
+12:51:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798289460000000000 O 49235.5 H 49250.0 L 49232.3 C 49249.9 V 1.416805 | quote 49249.9/49250.0 at 1798289459796000000, 56272 quotes so far
+12:51:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 103918 processed, orders open 0, positions open 0, data 102957, events 55
+12:51:59.999 info: BarObserverPlugin.BarObserver[0] Bar 1798289520000000000 O 49249.9 H 49250.5 L 49234.9 C 49234.9 V 5.076899 | quote 49233.9/49234.0 at 1798289519686000000, 57022 quotes so far
+12:52:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 105431 processed, orders open 0, positions open 0, data 104456, events 55
+12:52:59.999 info: BarObserverPlugin.BarObserver[0] Bar 1798289580000000000 O 49233.8 H 49249.6 L 49231.9 C 49249.5 V 4.743736 | quote 49249.5/49249.6 at 1798289579687000000, 57825 quotes so far
+12:53:42.922 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 106724 processed, orders open 0, positions open 0, data 105735, events 55
+12:54:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798289640000000000 O 49249.5 H 49261.1 L 49249.3 C 49261.1 V 5.192025 | quote 49261.0/49261.1 at 1798289639704000000, 58557 quotes so far
+12:54:42.924 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 108138 processed, orders open 0, positions open 0, data 107135, events 55
+12:55:00.004 info: Bytex.Core.Engines.OrderCoordinator[0] OrderSubmitted(O-20261226-125500-001-001-13)
+12:55:00.004 info: Bytex.Core.Engines.OrderCoordinator[0] OrderAccepted(O-20261226-125500-001-001-13)
+12:55:00.004 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-125500-001-001-13, Buy 0.010000 @ 49272.3, commission=0.98544600 USDT, Taker)
+12:55:00.004 info: Bytex.Examples.Strategies.EmaCross[0] Filled Buy 0.010000 @ 49272.3 (Taker)
+12:55:00.004 info: BarObserverPlugin.BarObserver[0] Bar 1798289700000000000 O 49261.1 H 49271.7 L 49261.1 C 49271.7 V 0.116669 | quote 49272.2/49272.3 at 1798289699702000000, 59302 quotes so far
+12:55:42.928 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 109605 processed, orders open 0, positions open 1, data 108588, events 60
+12:56:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798289760000000000 O 49272.2 H 49272.2 L 49257.6 C 49270.9 V 1.294585 | quote 49270.5/49270.6 at 1798289759719000000, 60069 quotes so far
+12:56:42.925 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 111062 processed, orders open 0, positions open 1, data 110031, events 60
+12:57:00.001 info: BarObserverPlugin.BarObserver[0] Bar 1798289820000000000 O 49270.5 H 49270.5 L 49244.6 C 49251.9 V 3.904994 | quote 49251.9/49252.0 at 1798289819726000000, 60859 quotes so far
+12:57:42.922 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 112526 processed, orders open 0, positions open 1, data 111481, events 60
+12:58:00.001 info: BarObserverPlugin.BarObserver[0] Bar 1798289880000000000 O 49251.9 H 49258.0 L 49251.1 C 49257.8 V 4.739421 | quote 49257.8/49257.9 at 1798289879745000000, 61678 quotes so far
+12:58:42.928 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 114047 processed, orders open 0, positions open 1, data 112988, events 60
+12:58:59.999 info: BarObserverPlugin.BarObserver[0] Bar 1798289940000000000 O 49257.8 H 49259.5 L 49243.4 C 49252.0 V 5.578758 | quote 49253.4/49253.5 at 1798289939703000000, 62513 quotes so far
+12:59:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 115400 processed, orders open 0, positions open 1, data 114327, events 60
+13:00:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderSubmitted(O-20261226-130000-001-001-14)
+13:00:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderAccepted(O-20261226-130000-001-001-14)
+13:00:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-130000-001-001-14, Sell 0.010000 @ 49253.5, commission=0.98507000 USDT, Taker)
+13:00:00.000 info: Bytex.Examples.Strategies.EmaCross[0] Filled Sell 0.010000 @ 49253.5 (Taker)
+13:00:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798290000000000000 O 49253.4 H 49257.2 L 49253.4 C 49253.6 V 0.597382 | quote 49253.5/49253.6 at 1798289999739000000, 63191 quotes so far
+13:00:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 116852 processed, orders open 0, positions open 0, data 115765, events 64
+13:01:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderSubmitted(O-20261226-130100-001-001-15)
+13:01:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderAccepted(O-20261226-130100-001-001-15)
+13:01:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-130100-001-001-15, Buy 0.010000 @ 49259.7, commission=0.98519400 USDT, Taker)
+13:01:00.000 info: Bytex.Examples.Strategies.EmaCross[0] Filled Buy 0.010000 @ 49259.7 (Taker)
+13:01:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798290060000000000 O 49253.6 H 49264.6 L 49253.6 C 49259.9 V 0.140711 | quote 49259.6/49259.7 at 1798290059787000000, 64027 quotes so far
+13:01:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 118854 processed, orders open 0, positions open 1, data 117753, events 69
+13:02:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798290120000000000 O 49259.7 H 49387.1 L 49259.7 C 49325.4 V 6.018774 | quote 49318.8/49318.9 at 1798290119664000000, 65367 quotes so far
+13:02:42.922 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 120588 processed, orders open 0, positions open 1, data 119473, events 69
+13:02:59.999 info: BarObserverPlugin.BarObserver[0] Bar 1798290180000000000 O 49318.9 H 49323.0 L 49302.6 C 49312.5 V 5.733698 | quote 49312.0/49312.1 at 1798290179645000000, 66370 quotes so far
+13:03:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 122399 processed, orders open 0, positions open 1, data 121270, events 69
+13:03:59.999 info: BarObserverPlugin.BarObserver[0] Bar 1798290240000000000 O 49312.0 H 49334.1 L 49301.5 C 49301.5 V 8.341038 | quote 49301.3/49301.4 at 1798290239763000000, 67378 quotes so far
+13:04:42.924 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 123916 processed, orders open 0, positions open 1, data 122773, events 69
+13:05:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798290300000000000 O 49301.3 H 49311.2 L 49294.5 C 49294.5 V 3.102194 | quote 49293.7/49293.8 at 1798290299692000000, 68222 quotes so far
+13:05:42.922 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 125405 processed, orders open 0, positions open 1, data 124248, events 69
+13:05:59.999 info: BarObserverPlugin.BarObserver[0] Bar 1798290360000000000 O 49293.8 H 49306.5 L 49293.6 C 49293.6 V 5.588352 | quote 49289.7/49289.8 at 1798290359730000000, 69104 quotes so far
+13:06:42.921 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 126899 processed, orders open 0, positions open 1, data 125728, events 69
+13:06:59.999 info: BarObserverPlugin.BarObserver[0] Bar 1798290420000000000 O 49289.8 H 49291.8 L 49279.1 C 49282.2 V 13.168176 | quote 49282.2/49282.3 at 1798290419687000000, 69863 quotes so far
+13:07:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 128723 processed, orders open 0, positions open 1, data 127538, events 69
+13:07:59.999 info: BarObserverPlugin.BarObserver[0] Bar 1798290480000000000 O 49282.3 H 49392.6 L 49282.3 C 49371.5 V 13.758921 | quote 49371.5/49371.6 at 1798290479727000000, 71291 quotes so far
+13:08:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 130785 processed, orders open 0, positions open 1, data 129586, events 69
+13:09:00.001 info: BarObserverPlugin.BarObserver[0] Bar 1798290540000000000 O 49371.5 H 49372.0 L 49354.9 C 49364.4 V 19.896893 | quote 49364.4/49364.5 at 1798290539725000000, 72322 quotes so far
+13:09:42.922 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 132540 processed, orders open 0, positions open 1, data 131327, events 69
+13:09:59.999 info: BarObserverPlugin.BarObserver[0] Bar 1798290600000000000 O 49364.5 H 49369.0 L 49358.1 C 49364.4 V 12.553742 | quote 49364.4/49364.5 at 1798290599703000000, 73259 quotes so far
+13:10:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 134660 processed, orders open 0, positions open 1, data 133433, events 69
+13:11:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798290660000000000 O 49364.4 H 49451.6 L 49355.4 C 49405.5 V 11.105356 | quote 49405.5/49405.6 at 1798290659664000000, 74735 quotes so far
+13:11:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 136424 processed, orders open 0, positions open 1, data 135183, events 69
+13:11:59.999 info: BarObserverPlugin.BarObserver[0] Bar 1798290720000000000 O 49405.6 H 49411.6 L 49394.1 C 49394.2 V 9.176407 | quote 49394.1/49394.2 at 1798290719727000000, 75654 quotes so far
+13:12:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 138188 processed, orders open 0, positions open 1, data 136933, events 69
+13:12:59.999 info: BarObserverPlugin.BarObserver[0] Bar 1798290780000000000 O 49394.2 H 49437.1 L 49394.2 C 49409.6 V 8.020095 | quote 49409.5/49409.6 at 1798290779653000000, 76642 quotes so far
+13:13:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 139830 processed, orders open 0, positions open 1, data 138561, events 69
+13:14:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798290840000000000 O 49409.5 H 49437.1 L 49392.7 C 49392.7 V 9.508303 | quote 49392.7/49392.8 at 1798290839782000000, 77651 quotes so far
+13:14:42.922 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 141393 processed, orders open 0, positions open 1, data 140110, events 69
+13:15:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798290900000000000 O 49392.8 H 49405.5 L 49391.6 C 49402.4 V 9.893922 | quote 49402.4/49402.5 at 1798290899666000000, 78517 quotes so far
+13:15:42.924 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 143090 processed, orders open 0, positions open 1, data 141793, events 69
+13:15:59.999 info: BarObserverPlugin.BarObserver[0] Bar 1798290960000000000 O 49400.8 H 49425.5 L 49395.4 C 49420.6 V 7.502738 | quote 49420.6/49420.7 at 1798290959710000000, 79533 quotes so far
+13:16:42.924 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 144907 processed, orders open 0, positions open 1, data 143596, events 69
+13:17:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798291020000000000 O 49420.6 H 49454.5 L 49420.6 C 49426.9 V 9.424409 | quote 49425.4/49425.5 at 1798291019683000000, 80545 quotes so far
+13:17:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 146465 processed, orders open 0, positions open 1, data 145140, events 69
+13:18:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798291080000000000 O 49425.4 H 49425.4 L 49405.9 C 49405.9 V 7.267382 | quote 49405.9/49406.0 at 1798291079744000000, 81396 quotes so far
+13:18:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 148009 processed, orders open 0, positions open 1, data 146670, events 69
+13:19:00.001 info: BarObserverPlugin.BarObserver[0] Bar 1798291140000000000 O 49406.0 H 49416.3 L 49401.8 C 49405.6 V 7.873769 | quote 49404.5/49404.6 at 1798291139685000000, 82166 quotes so far
+13:19:42.922 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 149394 processed, orders open 0, positions open 1, data 148041, events 69
+13:20:00.001 info: BarObserverPlugin.BarObserver[0] Bar 1798291200000000000 O 49404.5 H 49404.5 L 49392.6 C 49402.4 V 6.383559 | quote 49402.4/49402.5 at 1798291199608000000, 82946 quotes so far
+13:20:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 151008 processed, orders open 0, positions open 1, data 149641, events 69
+13:20:59.998 info: BarObserverPlugin.BarObserver[0] Bar 1798291260000000000 O 49402.5 H 49434.7 L 49402.5 C 49416.8 V 5.337903 | quote 49416.7/49416.8 at 1798291259727000000, 83815 quotes so far
+13:21:42.922 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 152647 processed, orders open 0, positions open 1, data 151266, events 69
+13:21:59.999 info: BarObserverPlugin.BarObserver[0] Bar 1798291320000000000 O 49416.7 H 49445.3 L 49406.5 C 49420.7 V 8.887194 | quote 49420.7/49420.8 at 1798291319782000000, 84726 quotes so far
+13:22:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 154185 processed, orders open 0, positions open 1, data 152790, events 69
+13:23:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798291380000000000 O 49420.8 H 49423.1 L 49401.2 C 49402.7 V 7.522162 | quote 49402.7/49402.8 at 1798291379705000000, 85501 quotes so far
+13:23:42.922 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 155623 processed, orders open 0, positions open 1, data 154214, events 69
+13:24:00.001 info: BarObserverPlugin.BarObserver[0] Bar 1798291440000000000 O 49402.8 H 49411.7 L 49393.8 C 49393.8 V 6.403300 | quote 49393.7/49393.8 at 1798291439720000000, 86300 quotes so far
+13:24:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 157112 processed, orders open 0, positions open 1, data 155689, events 69
+13:25:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798291500000000000 O 49393.7 H 49396.4 L 49376.6 C 49376.6 V 7.274193 | quote 49375.1/49375.2 at 1798291499665000000, 87122 quotes so far
+13:25:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 158684 processed, orders open 0, positions open 1, data 157247, events 69
+13:25:59.999 info: Bytex.Core.Engines.OrderCoordinator[0] OrderSubmitted(O-20261226-132559-001-001-16)
+13:25:59.999 info: Bytex.Core.Engines.OrderCoordinator[0] OrderAccepted(O-20261226-132559-001-001-16)
+13:25:59.999 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-132559-001-001-16, Sell 0.010000 @ 49367.1, commission=0.98734200 USDT, Taker)
+13:25:59.999 info: Bytex.Examples.Strategies.EmaCross[0] Filled Sell 0.010000 @ 49367.1 (Taker)
+13:26:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798291560000000000 O 49375.2 H 49391.6 L 49367.1 C 49367.2 V 4.942154 | quote 49367.1/49367.2 at 1798291559643000000, 87974 quotes so far
+13:26:42.922 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 160091 processed, orders open 0, positions open 0, data 158640, events 73
+13:26:59.999 info: BarObserverPlugin.BarObserver[0] Bar 1798291620000000000 O 49367.1 H 49368.9 L 49346.1 C 49346.1 V 6.350195 | quote 49346.1/49346.2 at 1798291619755000000, 88767 quotes so far
+13:27:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 161814 processed, orders open 0, positions open 0, data 160349, events 73
+13:28:00.002 info: BarObserverPlugin.BarObserver[0] Bar 1798291680000000000 O 49346.2 H 49356.8 L 49315.5 C 49329.4 V 7.750409 | quote 49329.4/49329.5 at 1798291679665000000, 89762 quotes so far
+13:28:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 163279 processed, orders open 0, positions open 0, data 161800, events 73
+13:28:59.999 info: BarObserverPlugin.BarObserver[0] Bar 1798291740000000000 O 49329.4 H 49329.5 L 49320.3 C 49329.5 V 5.432427 | quote 49330.8/49330.9 at 1798291739655000000, 90528 quotes so far
+13:29:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 164854 processed, orders open 0, positions open 0, data 163361, events 73
+13:30:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798291800000000000 O 49330.9 H 49349.1 L 49330.9 C 49342.7 V 7.674942 | quote 49342.7/49342.8 at 1798291799689000000, 91385 quotes so far
+13:30:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 166431 processed, orders open 0, positions open 0, data 164924, events 73
+13:30:59.998 info: BarObserverPlugin.BarObserver[0] Bar 1798291860000000000 O 49342.7 H 49343.1 L 49306.2 C 49317.3 V 5.864413 | quote 49318.7/49318.8 at 1798291859679000000, 92343 quotes so far
+13:31:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 168200 processed, orders open 0, positions open 0, data 166679, events 73
+13:32:00.002 info: BarObserverPlugin.BarObserver[0] Bar 1798291920000000000 O 49318.7 H 49432.1 L 49315.5 C 49432.1 V 6.730809 | quote 49424.2/49425.1 at 1798291919540000000, 93455 quotes so far
+13:32:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 170118 processed, orders open 0, positions open 0, data 168583, events 73
+13:33:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderSubmitted(O-20261226-133300-001-001-17)
+13:33:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderAccepted(O-20261226-133300-001-001-17)
+13:33:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-133300-001-001-17, Buy 0.010000 @ 49439.8, commission=0.98879600 USDT, Taker)
+13:33:00.000 info: Bytex.Examples.Strategies.EmaCross[0] Filled Buy 0.010000 @ 49439.8 (Taker)
+13:33:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798291980000000000 O 49419.6 H 49447.3 L 49406.7 C 49440.6 V 5.491879 | quote 49439.7/49439.8 at 1798291975512000000, 94457 quotes so far
+13:33:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 171979 processed, orders open 0, positions open 1, data 170430, events 78
+13:34:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798292040000000000 O 49439.7 H 49481.0 L 49417.5 C 49417.5 V 8.195513 | quote 49417.5/49417.6 at 1798292039737000000, 95568 quotes so far
+13:34:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 173550 processed, orders open 0, positions open 1, data 171987, events 78
+13:35:00.002 info: BarObserverPlugin.BarObserver[0] Bar 1798292100000000000 O 49417.5 H 49417.6 L 49388.8 C 49413.3 V 7.724453 | quote 49413.3/49413.4 at 1798292099656000000, 96440 quotes so far
+13:35:42.922 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 175086 processed, orders open 0, positions open 1, data 173509, events 78
+13:35:59.998 info: BarObserverPlugin.BarObserver[0] Bar 1798292160000000000 O 49413.3 H 49413.3 L 49395.5 C 49398.0 V 5.687762 | quote 49397.5/49397.6 at 1798292159657000000, 97227 quotes so far
+13:36:42.922 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 176647 processed, orders open 0, positions open 1, data 175056, events 78
+13:37:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798292220000000000 O 49396.4 H 49416.3 L 49385.6 C 49416.2 V 7.781094 | quote 49416.2/49416.3 at 1798292219652000000, 98140 quotes so far
+13:37:42.924 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 178175 processed, orders open 0, positions open 1, data 176570, events 78
+13:38:00.002 info: BarObserverPlugin.BarObserver[0] Bar 1798292280000000000 O 49416.3 H 49416.3 L 49396.0 C 49401.9 V 6.025392 | quote 49401.9/49402.0 at 1798292279680000000, 98925 quotes so far
+13:38:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 179611 processed, orders open 0, positions open 1, data 177992, events 78
+13:39:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798292340000000000 O 49401.9 H 49405.6 L 49381.9 C 49399.5 V 6.938011 | quote 49399.4/49399.5 at 1798292339678000000, 99758 quotes so far
+13:39:42.922 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 181171 processed, orders open 0, positions open 1, data 179538, events 78
+13:40:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798292400000000000 O 49399.4 H 49399.4 L 49378.1 C 49378.1 V 7.957123 | quote 49377.1/49377.2 at 1798292399718000000, 100580 quotes so far
+13:40:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 182586 processed, orders open 0, positions open 1, data 180939, events 78
+13:41:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderSubmitted(O-20261226-134059-001-001-18)
+13:41:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderAccepted(O-20261226-134059-001-001-18)
+13:41:00.001 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-134059-001-001-18, Sell 0.010000 @ 49372.4, commission=0.98744800 USDT, Taker)
+13:41:00.001 info: Bytex.Examples.Strategies.EmaCross[0] Filled Sell 0.010000 @ 49372.4 (Taker)
+13:41:00.001 info: BarObserverPlugin.BarObserver[0] Bar 1798292460000000000 O 49377.1 H 49382.7 L 49372.5 C 49372.5 V 4.977336 | quote 49372.4/49372.5 at 1798292459656000000, 101314 quotes so far
+13:41:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 184243 processed, orders open 0, positions open 0, data 182582, events 82
+13:42:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798292520000000000 O 49372.5 H 49375.0 L 49342.1 C 49342.2 V 5.453874 | quote 49342.1/49342.2 at 1798292519683000000, 102302 quotes so far
+13:42:42.922 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 185781 processed, orders open 0, positions open 0, data 184106, events 82
+13:42:59.999 info: BarObserverPlugin.BarObserver[0] Bar 1798292580000000000 O 49342.2 H 49344.6 L 49325.7 C 49325.7 V 4.079813 | quote 49324.9/49325.0 at 1798292579737000000, 103176 quotes so far
+13:43:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 187391 processed, orders open 0, positions open 0, data 185702, events 82
+13:43:59.999 info: BarObserverPlugin.BarObserver[0] Bar 1798292640000000000 O 49324.9 H 49332.5 L 49291.7 C 49301.5 V 4.578514 | quote 49305.0/49305.1 at 1798292639626000000, 104139 quotes so far
+13:44:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 189102 processed, orders open 0, positions open 0, data 187399, events 82
+13:44:59.999 info: BarObserverPlugin.BarObserver[0] Bar 1798292700000000000 O 49305.0 H 49311.2 L 49291.4 C 49311.2 V 4.404455 | quote 49311.1/49311.2 at 1798292699659000000, 105055 quotes so far
+13:45:42.924 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 190754 processed, orders open 0, positions open 0, data 189037, events 82
+13:45:59.999 info: BarObserverPlugin.BarObserver[0] Bar 1798292760000000000 O 49311.1 H 49342.7 L 49308.2 C 49334.3 V 1.197224 | quote 49334.2/49334.3 at 1798292759673000000, 105983 quotes so far
+13:46:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 192660 processed, orders open 0, positions open 0, data 190929, events 82
+13:47:00.001 info: BarObserverPlugin.BarObserver[0] Bar 1798292820000000000 O 49334.3 H 49346.0 L 49328.7 C 49338.6 V 5.444196 | quote 49338.6/49338.7 at 1798292819626000000, 107014 quotes so far
+13:47:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 194219 processed, orders open 0, positions open 0, data 192474, events 82
+13:48:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798292880000000000 O 49338.7 H 49357.5 L 49338.6 C 49352.4 V 4.804901 | quote 49352.3/49352.4 at 1798292879785000000, 107779 quotes so far
+13:48:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 195666 processed, orders open 0, positions open 0, data 193907, events 82
+13:48:59.998 info: BarObserverPlugin.BarObserver[0] Bar 1798292940000000000 O 49352.3 H 49352.3 L 49330.6 C 49336.9 V 4.335010 | quote 49336.9/49337.0 at 1798292939708000000, 108587 quotes so far
+13:49:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 197158 processed, orders open 0, positions open 0, data 195385, events 82
+13:50:00.001 info: BarObserverPlugin.BarObserver[0] Bar 1798293000000000000 O 49337.0 H 49362.9 L 49337.0 C 49362.9 V 5.092479 | quote 49362.8/49362.9 at 1798292999685000000, 109410 quotes so far
+13:50:42.925 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 198629 processed, orders open 0, positions open 0, data 196842, events 82
+13:50:59.999 info: Bytex.Core.Engines.OrderCoordinator[0] OrderSubmitted(O-20261226-135059-001-001-19)
+13:50:59.999 info: Bytex.Core.Engines.OrderCoordinator[0] OrderAccepted(O-20261226-135059-001-001-19)
+13:51:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-135059-001-001-19, Buy 0.010000 @ 49374.0, commission=0.98748000 USDT, Taker)
+13:51:00.000 info: Bytex.Examples.Strategies.EmaCross[0] Filled Buy 0.010000 @ 49374.0 (Taker)
+13:51:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798293060000000000 O 49362.8 H 49386.9 L 49358.3 C 49378.8 V 2.983369 | quote 49373.9/49374.0 at 1798293059745000000, 110202 quotes so far
+13:51:42.922 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 200045 processed, orders open 0, positions open 1, data 198244, events 87
+13:51:59.999 info: BarObserverPlugin.BarObserver[0] Bar 1798293120000000000 O 49373.9 H 49394.2 L 49373.6 C 49394.2 V 4.395143 | quote 49394.1/49394.2 at 1798293119715000000, 110954 quotes so far
+13:52:42.925 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 201561 processed, orders open 0, positions open 1, data 199746, events 87
+13:53:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798293180000000000 O 49394.2 H 49402.7 L 49380.9 C 49402.1 V 5.578824 | quote 49402.1/49402.2 at 1798293179725000000, 111775 quotes so far
+13:53:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 203026 processed, orders open 0, positions open 1, data 201197, events 87
+13:53:59.999 info: BarObserverPlugin.BarObserver[0] Bar 1798293240000000000 O 49402.2 H 49402.2 L 49376.0 C 49376.0 V 3.956008 | quote 49376.0/49376.1 at 1798293239617000000, 112509 quotes so far
+13:54:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 204477 processed, orders open 0, positions open 1, data 202634, events 87
+13:54:59.999 info: BarObserverPlugin.BarObserver[0] Bar 1798293300000000000 O 49376.0 H 49396.4 L 49359.9 C 49385.6 V 5.850518 | quote 49384.2/49384.3 at 1798293299728000000, 113342 quotes so far
+13:55:42.922 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 206675 processed, orders open 0, positions open 1, data 204818, events 87
+13:55:59.999 info: BarObserverPlugin.BarObserver[0] Bar 1798293360000000000 O 49384.2 H 49513.0 L 49376.2 C 49448.9 V 4.300088 | quote 49448.8/49448.9 at 1798293359726000000, 114654 quotes so far
+13:56:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 208376 processed, orders open 0, positions open 1, data 206505, events 87
+13:57:00.001 info: BarObserverPlugin.BarObserver[0] Bar 1798293420000000000 O 49448.9 H 49467.8 L 49427.7 C 49427.7 V 4.341174 | quote 49420.7/49420.8 at 1798293419654000000, 115710 quotes so far
+13:57:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 210023 processed, orders open 0, positions open 1, data 208138, events 87
+13:57:59.999 info: BarObserverPlugin.BarObserver[0] Bar 1798293480000000000 O 49420.7 H 49425.4 L 49411.7 C 49425.4 V 3.692280 | quote 49425.3/49425.4 at 1798293479681000000, 116654 quotes so far
+13:58:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 211504 processed, orders open 0, positions open 1, data 209605, events 87
+13:59:00.002 info: BarObserverPlugin.BarObserver[0] Bar 1798293540000000000 O 49425.3 H 49427.0 L 49413.6 C 49426.0 V 7.038926 | quote 49426.0/49426.1 at 1798293539641000000, 117436 quotes so far
+13:59:42.921 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 212925 processed, orders open 0, positions open 1, data 211012, events 87
+13:59:59.999 info: BarObserverPlugin.BarObserver[0] Bar 1798293600000000000 O 49426.0 H 49452.6 L 49426.0 C 49447.5 V 1.960854 | quote 49448.2/49448.3 at 1798293599227000000, 118178 quotes so far
+14:00:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 214591 processed, orders open 0, positions open 1, data 212664, events 87
+14:01:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798293660000000000 O 49448.2 H 49467.7 L 49429.2 C 49464.9 V 4.704632 | quote 49459.5/49459.6 at 1798293659626000000, 119165 quotes so far
+14:01:42.922 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 216429 processed, orders open 0, positions open 1, data 214488, events 87
+14:02:00.002 info: BarObserverPlugin.BarObserver[0] Bar 1798293720000000000 O 49459.5 H 49547.7 L 49455.3 C 49519.1 V 9.446312 | quote 49519.1/49519.2 at 1798293719676000000, 120473 quotes so far
+14:02:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 218633 processed, orders open 0, positions open 1, data 216678, events 87
+14:03:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798293780000000000 O 49519.1 H 49529.4 L 49482.0 C 49482.1 V 13.092653 | quote 49482.0/49482.1 at 1798293779684000000, 121676 quotes so far
+14:03:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 220677 processed, orders open 0, positions open 1, data 218708, events 87
+14:03:59.999 info: BarObserverPlugin.BarObserver[0] Bar 1798293840000000000 O 49482.1 H 49551.1 L 49482.1 C 49503.0 V 15.097109 | quote 49503.0/49503.1 at 1798293839726000000, 122889 quotes so far
+14:04:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 222481 processed, orders open 0, positions open 1, data 220498, events 87
+14:05:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798293900000000000 O 49503.1 H 49644.6 L 49464.0 C 49478.0 V 24.210735 | quote 49477.9/49478.0 at 1798293899719000000, 123931 quotes so far
+14:05:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 224552 processed, orders open 0, positions open 1, data 222555, events 87
+14:06:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798293960000000000 O 49477.9 H 49529.9 L 49473.7 C 49505.8 V 8.350342 | quote 49505.8/49505.9 at 1798293959680000000, 125036 quotes so far
+14:06:42.925 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 226352 processed, orders open 0, positions open 1, data 224341, events 87
+14:06:59.999 info: BarObserverPlugin.BarObserver[0] Bar 1798294020000000000 O 49505.8 H 49521.0 L 49471.4 C 49471.4 V 13.208466 | quote 49471.3/49471.4 at 1798294019305000000, 126029 quotes so far
+14:07:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 228018 processed, orders open 0, positions open 1, data 225993, events 87
+14:08:00.002 info: BarObserverPlugin.BarObserver[0] Bar 1798294080000000000 O 49471.3 H 49477.4 L 49453.2 C 49453.2 V 8.370663 | quote 49453.0/49453.1 at 1798294079705000000, 126951 quotes so far
+14:08:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 229602 processed, orders open 0, positions open 1, data 227563, events 87
+14:09:00.004 info: BarObserverPlugin.BarObserver[0] Bar 1798294140000000000 O 49453.0 H 49454.5 L 49436.2 C 49446.7 V 9.786058 | quote 49446.7/49446.8 at 1798294139718000000, 127854 quotes so far
+14:09:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 231178 processed, orders open 0, positions open 1, data 229125, events 87
+14:10:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798294200000000000 O 49446.8 H 49448.3 L 49431.9 C 49439.2 V 11.881632 | quote 49436.1/49436.2 at 1798294199701000000, 128732 quotes so far
+14:10:42.922 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 232753 processed, orders open 0, positions open 1, data 230686, events 87
+14:11:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderSubmitted(O-20261226-141059-001-001-20)
+14:11:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderAccepted(O-20261226-141059-001-001-20)
+14:11:00.001 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-141059-001-001-20, Sell 0.010000 @ 49429.5, commission=0.98859000 USDT, Taker)
+14:11:00.001 info: Bytex.Examples.Strategies.EmaCross[0] Filled Sell 0.010000 @ 49429.5 (Taker)
+14:11:00.001 info: BarObserverPlugin.BarObserver[0] Bar 1798294260000000000 O 49436.2 H 49442.9 L 49424.9 C 49429.5 V 10.064568 | quote 49429.5/49429.6 at 1798294259684000000, 129549 quotes so far
+14:11:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 234294 processed, orders open 0, positions open 0, data 232213, events 91
+14:11:59.999 info: BarObserverPlugin.BarObserver[0] Bar 1798294320000000000 O 49429.5 H 49453.1 L 49419.9 C 49445.5 V 7.775774 | quote 49445.5/49445.6 at 1798294319705000000, 130423 quotes so far
+14:12:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 235982 processed, orders open 0, positions open 0, data 233887, events 91
+14:13:00.001 info: BarObserverPlugin.BarObserver[0] Bar 1798294380000000000 O 49445.5 H 49445.5 L 49419.9 C 49437.7 V 9.016490 | quote 49437.6/49437.7 at 1798294379726000000, 131369 quotes so far
+14:13:42.922 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 237452 processed, orders open 0, positions open 0, data 235343, events 91
+14:14:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798294440000000000 O 49437.6 H 49439.2 L 49433.0 C 49439.1 V 8.008603 | quote 49439.1/49439.2 at 1798294439745000000, 132140 quotes so far
+14:14:42.922 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 238941 processed, orders open 0, positions open 0, data 236818, events 91
+14:14:59.999 info: BarObserverPlugin.BarObserver[0] Bar 1798294500000000000 O 49439.2 H 49439.2 L 49424.8 C 49427.1 V 2.587305 | quote 49427.0/49427.1 at 1798294499470000000, 132951 quotes so far
+14:15:42.925 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 240561 processed, orders open 0, positions open 0, data 238424, events 91
+14:16:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798294560000000000 O 49427.0 H 49427.0 L 49398.2 C 49417.7 V 7.630311 | quote 49417.7/49417.8 at 1798294559603000000, 133848 quotes so far
+14:16:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 242025 processed, orders open 0, positions open 0, data 239874, events 91
+14:17:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798294620000000000 O 49417.8 H 49424.4 L 49407.1 C 49407.1 V 7.064744 | quote 49407.1/49407.2 at 1798294619735000000, 134689 quotes so far
+14:17:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 243593 processed, orders open 0, positions open 0, data 241428, events 91
+14:18:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798294680000000000 O 49407.1 H 49407.1 L 49384.2 C 49388.9 V 8.580512 | quote 49388.8/49388.9 at 1798294679759000000, 135494 quotes so far
+14:18:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 245189 processed, orders open 0, positions open 0, data 243010, events 91
+14:18:59.998 info: BarObserverPlugin.BarObserver[0] Bar 1798294740000000000 O 49388.9 H 49403.6 L 49383.0 C 49392.0 V 10.628328 | quote 49391.9/49392.0 at 1798294739674000000, 136377 quotes so far
+14:19:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 246662 processed, orders open 0, positions open 0, data 244469, events 91
+14:20:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798294800000000000 O 49391.9 H 49399.4 L 49391.9 C 49392.5 V 1.995303 | quote 49391.9/49392.0 at 1798294799712000000, 137132 quotes so far
+14:20:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 248221 processed, orders open 0, positions open 0, data 246014, events 91
+14:21:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798294860000000000 O 49391.9 H 49391.9 L 49358.7 C 49372.3 V 3.781373 | quote 49372.2/49372.3 at 1798294859754000000, 138015 quotes so far
+14:21:42.922 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 249737 processed, orders open 0, positions open 0, data 247516, events 91
+14:21:59.998 info: BarObserverPlugin.BarObserver[0] Bar 1798294920000000000 O 49372.3 H 49378.1 L 49372.2 C 49378.0 V 6.296102 | quote 49378.0/49378.1 at 1798294919759000000, 138813 quotes so far
+14:22:42.922 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 251194 processed, orders open 0, positions open 0, data 248959, events 91
+14:23:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798294980000000000 O 49378.1 H 49380.3 L 49361.2 C 49364.7 V 6.253025 | quote 49364.7/49364.8 at 1798294979707000000, 139560 quotes so far
+14:23:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 252603 processed, orders open 0, positions open 0, data 250354, events 91
+14:23:59.999 info: BarObserverPlugin.BarObserver[0] Bar 1798295040000000000 O 49364.7 H 49366.0 L 49361.2 C 49364.3 V 6.418093 | quote 49364.3/49364.4 at 1798295039764000000, 140324 quotes so far
+14:24:42.925 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 254067 processed, orders open 0, positions open 0, data 251804, events 91
+14:24:59.999 info: BarObserverPlugin.BarObserver[0] Bar 1798295100000000000 O 49364.3 H 49364.4 L 49336.5 C 49354.3 V 4.933563 | quote 49354.3/49354.4 at 1798295099678000000, 141151 quotes so far
+14:25:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 255578 processed, orders open 0, positions open 0, data 253301, events 91
+14:26:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798295160000000000 O 49354.4 H 49391.1 L 49354.4 C 49385.2 V 4.444603 | quote 49385.2/49385.3 at 1798295159685000000, 141979 quotes so far
+14:26:42.922 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 257037 processed, orders open 0, positions open 0, data 254746, events 91
+14:27:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798295220000000000 O 49385.2 H 49385.3 L 49368.3 C 49368.3 V 5.355420 | quote 49368.3/49368.4 at 1798295219709000000, 142733 quotes so far
+14:27:42.922 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 258491 processed, orders open 0, positions open 0, data 256186, events 91
+14:27:59.999 info: BarObserverPlugin.BarObserver[0] Bar 1798295280000000000 O 49368.3 H 49372.0 L 49354.2 C 49361.9 V 5.423437 | quote 49361.9/49362.0 at 1798295279687000000, 143482 quotes so far
+14:28:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 259933 processed, orders open 0, positions open 0, data 257614, events 91
+14:28:59.999 info: BarObserverPlugin.BarObserver[0] Bar 1798295340000000000 O 49361.9 H 49361.9 L 49352.3 C 49352.4 V 6.517679 | quote 49352.3/49352.4 at 1798295339639000000, 144240 quotes so far
+14:29:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 261321 processed, orders open 0, positions open 0, data 258988, events 91
+14:30:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798295400000000000 O 49352.4 H 49352.4 L 49346.1 C 49346.1 V 3.455294 | quote 49345.1/49345.2 at 1798295399705000000, 144952 quotes so far
+14:30:42.922 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 262772 processed, orders open 0, positions open 0, data 260425, events 91
+14:30:59.999 info: BarObserverPlugin.BarObserver[0] Bar 1798295460000000000 O 49345.2 H 49378.1 L 49345.2 C 49378.0 V 1.017683 | quote 49378.0/49378.1 at 1798295459657000000, 145740 quotes so far
+14:31:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 264206 processed, orders open 0, positions open 0, data 261845, events 91
+14:31:59.999 info: BarObserverPlugin.BarObserver[0] Bar 1798295520000000000 O 49378.1 H 49379.6 L 49347.2 C 49347.3 V 10.747380 | quote 49347.2/49347.3 at 1798295519672000000, 146556 quotes so far
+14:32:42.926 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 265781 processed, orders open 0, positions open 0, data 263406, events 91
+14:33:00.001 info: BarObserverPlugin.BarObserver[0] Bar 1798295580000000000 O 49347.3 H 49375.1 L 49347.3 C 49374.7 V 11.389836 | quote 49374.7/49374.8 at 1798295579654000000, 147406 quotes so far
+14:33:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 267270 processed, orders open 0, positions open 0, data 264881, events 91
+14:34:00.002 info: BarObserverPlugin.BarObserver[0] Bar 1798295640000000000 O 49374.7 H 49389.3 L 49374.7 C 49385.8 V 9.684787 | quote 49385.7/49385.8 at 1798295639754000000, 148218 quotes so far
+14:34:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 268761 processed, orders open 0, positions open 0, data 266358, events 91
+14:35:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798295700000000000 O 49385.8 H 49385.8 L 49376.1 C 49377.4 V 11.702630 | quote 49377.3/49377.4 at 1798295699719000000, 148979 quotes so far
+14:35:42.921 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 270118 processed, orders open 0, positions open 0, data 267701, events 91
+14:35:59.999 info: BarObserverPlugin.BarObserver[0] Bar 1798295760000000000 O 49377.4 H 49377.4 L 49370.5 C 49370.6 V 8.078432 | quote 49370.5/49370.6 at 1798295759689000000, 149654 quotes so far
+14:36:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 271500 processed, orders open 0, positions open 0, data 269069, events 91
+14:36:59.999 info: Bytex.Core.Engines.OrderCoordinator[0] OrderSubmitted(O-20261226-143659-001-001-21)
+14:36:59.999 info: Bytex.Core.Engines.OrderCoordinator[0] OrderAccepted(O-20261226-143659-001-001-21)
+14:37:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-143659-001-001-21, Buy 0.000261 @ 49387.3, commission=0.02578017 USDT, Taker)
+14:37:00.000 info: Bytex.Examples.Strategies.EmaCross[0] Filled Buy 0.000261 @ 49387.3 (Taker)
+14:37:00.001 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-143659-001-001-21, Buy 0.000200 @ 49388.8, commission=0.01975552 USDT, Taker)
+14:37:00.001 info: Bytex.Examples.Strategies.EmaCross[0] Filled Buy 0.000200 @ 49388.8 (Taker)
+14:37:00.002 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-143659-001-001-21, Buy 0.000298 @ 49389.3, commission=0.02943602 USDT, Taker)
+14:37:00.002 info: Bytex.Examples.Strategies.EmaCross[0] Filled Buy 0.000298 @ 49389.3 (Taker)
+14:37:00.002 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-143659-001-001-21, Buy 0.000200 @ 49390.3, commission=0.01975612 USDT, Taker)
+14:37:00.002 info: Bytex.Examples.Strategies.EmaCross[0] Filled Buy 0.000200 @ 49390.3 (Taker)
+14:37:00.002 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-143659-001-001-21, Buy 0.000200 @ 49391.9, commission=0.01975676 USDT, Taker)
+14:37:00.002 info: Bytex.Examples.Strategies.EmaCross[0] Filled Buy 0.000200 @ 49391.9 (Taker)
+14:37:00.002 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-143659-001-001-21, Buy 0.000200 @ 49393.4, commission=0.01975736 USDT, Taker)
+14:37:00.002 info: Bytex.Examples.Strategies.EmaCross[0] Filled Buy 0.000200 @ 49393.4 (Taker)
+14:37:00.002 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-143659-001-001-21, Buy 0.008641 @ 49393.7, commission=0.85362192 USDT, Taker)
+14:37:00.002 info: Bytex.Examples.Strategies.EmaCross[0] Filled Buy 0.008641 @ 49393.7 (Taker)
+14:37:00.002 info: BarObserverPlugin.BarObserver[0] Bar 1798295820000000000 O 49370.5 H 49387.3 L 49368.9 C 49387.3 V 5.976020 | quote 49387.2/49387.3 at 1798295819715000000, 150456 quotes so far
+14:37:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 273066 processed, orders open 0, positions open 1, data 270621, events 108
+14:37:59.999 info: BarObserverPlugin.BarObserver[0] Bar 1798295880000000000 O 49387.3 H 49410.7 L 49387.3 C 49405.9 V 4.887085 | quote 49405.2/49405.3 at 1798295879682000000, 151322 quotes so far
+14:38:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 274827 processed, orders open 0, positions open 1, data 272368, events 108
+14:39:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798295940000000000 O 49405.2 H 49467.6 L 49404.0 C 49436.9 V 6.461955 | quote 49436.9/49437.0 at 1798295939741000000, 152288 quotes so far
+14:39:42.923 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 276373 processed, orders open 0, positions open 1, data 273900, events 108
+14:39:59.999 info: BarObserverPlugin.BarObserver[0] Bar 1798296000000000000 O 49436.9 H 49437.1 L 49424.4 C 49425.6 V 6.946146 | quote 49425.5/49425.6 at 1798295999663000000, 153132 quotes so far
+14:40:42.922 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 277822 processed, orders open 0, positions open 1, data 275335, events 108
+14:41:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798296060000000000 O 49425.6 H 49425.6 L 49411.5 C 49420.6 V 7.299853 | quote 49420.6/49420.7 at 1798296059674000000, 153889 quotes so far
+14:41:42.922 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 279221 processed, orders open 0, positions open 1, data 276720, events 108
+14:41:59.999 info: BarObserverPlugin.BarObserver[0] Bar 1798296120000000000 O 49419.5 H 49419.5 L 49409.1 C 49416.3 V 10.785939 | quote 49416.2/49416.3 at 1798296119662000000, 154632 quotes so far
+14:42:42.926 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 280669 processed, orders open 0, positions open 1, data 278154, events 108
+14:43:00.000 info: BarObserverPlugin.BarObserver[0] Bar 1798296180000000000 O 49416.2 H 49421.7 L 49410.4 C 49420.8 V 9.034878 | quote 49420.7/49420.8 at 1798296179141000000, 155405 quotes so far
+14:43:39.644 info: Bytex.Live.TradingNode[0] Stopping trading node SANDBOX-001
+14:43:41.648 info: Bytex.Core.TradingRuntime.TradingRuntime[0] Stopping tradingRuntime SANDBOX-001
+14:43:41.651 info: Bytex.Core.Engines.OrderCoordinator[0] OrderSubmitted(O-20261226-144341-001-001-22)
+14:43:41.651 info: Bytex.Core.Engines.OrderCoordinator[0] OrderAccepted(O-20261226-144341-001-001-22)
+14:43:41.651 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-144341-001-001-22, Sell 0.010000 @ 49416.0, commission=0.98832000 USDT, Taker)
+14:43:41.653 info: Bytex.Core.TradingRuntime.TradingRuntime[0] TradingRuntime SANDBOX-001 stopped
+14:43:41.661 warn: Bytex.Core.Engines.OrderCoordinator[0] Execution client GATE-SANDBOX disconnected: disconnect requested
+14:43:41.676 warn: Bytex.Core.Engines.MarketDataService[0] Data client GATE disconnected: disconnect requested
+14:43:41.677 info: Bytex.Live.TradingNode[0] Trading node SANDBOX-001 stopped

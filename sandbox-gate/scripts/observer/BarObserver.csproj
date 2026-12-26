@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><TargetFramework>net10.0</TargetFramework><Nullable>enable</Nullable><ImplicitUsings>enable</ImplicitUsings></PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Bytex.Core"><HintPath>../../sandbox/src/Bytex.Live/bin/Debug/net10.0/Bytex.Core.dll</HintPath><Private>false</Private></Reference>
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.0" ExcludeAssets="runtime" />
+  </ItemGroup>
+</Project>

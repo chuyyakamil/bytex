@@ -1,0 +1,302 @@
+11:42:12.493 info: Bytex.Live.Control.NodeControlServer[0] Control channel gate-a listening on /tmp/bytex-gate-a.sock
+11:42:12.539 info: Bytex.Core.Engines.MarketDataService[0] Registered data client GATE
+11:42:12.606 info: Bytex.Core.Engines.OrderCoordinator[0] Registered execution client GATE-SANDBOX for GATE
+11:42:12.682 info: Bytex.Live.Control.NodeControlServer[0] Control channel gate-a connected
+11:42:12.718 info: Bytex.Core.Trading.ModuleHost[0] Registered strategy EmaCross-001
+11:42:12.719 info: Bytex.Live.TradingNode[0] Starting trading node SANDBOX-001 (Sandbox)
+11:42:14.725 info: Bytex.Adapters.Gate.GateDataClient[0] WebSocket connected to wss://api.gateio.ws/ws/v4/
+11:42:14.731 info: Bytex.Core.Engines.MarketDataService[0] Data client GATE connected
+11:42:14.756 info: Bytex.Live.Sandbox.SandboxExecutionClient[0] Asked GATE for the book of bx-market:v2/GATE/BTC_USDT: this node's paper venue matches against it
+11:42:14.770 info: Bytex.Core.Portfolios.Portfolio[0] Initialized account CashAccount(id=GATE-SANDBOX, type=Cash, base=None, balances=[100000.00000000 USDT, 1.00000000 BTC])
+11:42:14.791 info: Bytex.Core.Engines.OrderCoordinator[0] Execution client GATE-SANDBOX connected
+11:42:14.792 info: Bytex.Core.TradingRuntime.TradingRuntime[0] Starting tradingRuntime SANDBOX-001 (Sandbox, instance 31470b9e12d74793b6a5bfa7928cf720)
+11:42:14.813 info: Bytex.Core.TradingRuntime.TradingRuntime[0] TradingRuntime SANDBOX-001 running
+11:42:14.814 info: Bytex.Live.TradingNode[0] Trading node SANDBOX-001 running with 1 strategies
+11:43:14.816 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 1262 processed, orders open 0, positions open 0, data 1240, events 1
+11:44:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 2556 processed, orders open 0, positions open 0, data 2520, events 1
+11:45:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 3884 processed, orders open 0, positions open 0, data 3834, events 1
+11:46:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 5217 processed, orders open 0, positions open 0, data 5153, events 1
+11:47:14.815 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 6503 processed, orders open 0, positions open 0, data 6425, events 1
+11:48:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 7834 processed, orders open 0, positions open 0, data 7742, events 1
+11:49:14.815 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 9087 processed, orders open 0, positions open 0, data 8981, events 1
+11:50:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 10360 processed, orders open 0, positions open 0, data 10240, events 1
+11:51:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 11623 processed, orders open 0, positions open 0, data 11489, events 1
+11:52:14.813 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 12972 processed, orders open 0, positions open 0, data 12824, events 1
+11:53:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 14302 processed, orders open 0, positions open 0, data 14140, events 1
+11:54:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 15627 processed, orders open 0, positions open 0, data 15451, events 1
+11:55:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 16877 processed, orders open 0, positions open 0, data 16687, events 1
+11:56:00.054 info: Bytex.Core.Engines.OrderCoordinator[0] OrderSubmitted(O-20261226-115600-001-001-1)
+11:56:00.085 info: Bytex.Core.Engines.OrderCoordinator[0] OrderAccepted(O-20261226-115600-001-001-1)
+11:56:00.132 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-115600-001-001-1, Buy 0.010000 @ 49281.9, commission=0.98563800 USDT, Taker)
+11:56:00.146 info: Bytex.Examples.Strategies.EmaCross[0] Filled Buy 0.010000 @ 49281.9 (Taker)
+11:56:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 18145 processed, orders open 0, positions open 1, data 17941, events 6
+11:57:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 19408 processed, orders open 0, positions open 1, data 19190, events 6
+11:58:14.816 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 20665 processed, orders open 0, positions open 1, data 20433, events 6
+11:59:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 21932 processed, orders open 0, positions open 1, data 21686, events 6
+12:00:14.817 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 23205 processed, orders open 0, positions open 1, data 22945, events 6
+12:01:00.003 info: Bytex.Core.Engines.OrderCoordinator[0] OrderSubmitted(O-20261226-120100-001-001-2)
+12:01:00.003 info: Bytex.Core.Engines.OrderCoordinator[0] OrderAccepted(O-20261226-120100-001-001-2)
+12:01:00.016 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-120100-001-001-2, Sell 0.010000 @ 49268.2, commission=0.98536400 USDT, Taker)
+12:01:00.016 info: Bytex.Examples.Strategies.EmaCross[0] Filled Sell 0.010000 @ 49268.2 (Taker)
+12:01:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 24473 processed, orders open 0, positions open 0, data 24199, events 10
+12:02:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 25763 processed, orders open 0, positions open 0, data 25475, events 10
+12:03:14.813 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 27024 processed, orders open 0, positions open 0, data 26722, events 10
+12:04:14.813 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 28356 processed, orders open 0, positions open 0, data 28040, events 10
+12:05:00.001 info: Bytex.Core.Engines.OrderCoordinator[0] OrderSubmitted(O-20261226-120500-001-001-3)
+12:05:00.002 info: Bytex.Core.Engines.OrderCoordinator[0] OrderAccepted(O-20261226-120500-001-001-3)
+12:05:00.002 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-120500-001-001-3, Buy 0.010000 @ 49312.6, commission=0.98625200 USDT, Taker)
+12:05:00.002 info: Bytex.Examples.Strategies.EmaCross[0] Filled Buy 0.010000 @ 49312.6 (Taker)
+12:05:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 29611 processed, orders open 0, positions open 1, data 29281, events 15
+12:06:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 30918 processed, orders open 0, positions open 1, data 30574, events 15
+12:07:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 32232 processed, orders open 0, positions open 1, data 31874, events 15
+12:08:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 33497 processed, orders open 0, positions open 1, data 33125, events 15
+12:09:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 34750 processed, orders open 0, positions open 1, data 34364, events 15
+12:10:14.815 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 35732 processed, orders open 0, positions open 1, data 35332, events 15
+12:11:14.816 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 36966 processed, orders open 0, positions open 1, data 36552, events 15
+12:12:14.813 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 38479 processed, orders open 0, positions open 1, data 38051, events 15
+12:13:00.002 info: Bytex.Core.Engines.OrderCoordinator[0] OrderSubmitted(O-20261226-121300-001-001-4)
+12:13:00.003 info: Bytex.Core.Engines.OrderCoordinator[0] OrderAccepted(O-20261226-121300-001-001-4)
+12:13:00.004 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-121300-001-001-4, Sell 0.010000 @ 49279.9, commission=0.98559800 USDT, Taker)
+12:13:00.004 info: Bytex.Examples.Strategies.EmaCross[0] Filled Sell 0.010000 @ 49279.9 (Taker)
+12:13:14.813 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 39772 processed, orders open 0, positions open 0, data 39330, events 19
+12:14:14.813 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 41063 processed, orders open 0, positions open 0, data 40607, events 19
+12:15:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 42448 processed, orders open 0, positions open 0, data 41978, events 19
+12:16:14.813 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 43970 processed, orders open 0, positions open 0, data 43486, events 19
+12:17:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 45490 processed, orders open 0, positions open 0, data 44992, events 19
+12:18:14.818 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 46841 processed, orders open 0, positions open 0, data 46329, events 19
+12:19:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 48203 processed, orders open 0, positions open 0, data 47677, events 19
+12:20:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 49478 processed, orders open 0, positions open 0, data 48938, events 19
+12:21:14.813 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 50742 processed, orders open 0, positions open 0, data 50188, events 19
+12:22:14.813 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 52032 processed, orders open 0, positions open 0, data 51464, events 19
+12:23:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 53296 processed, orders open 0, positions open 0, data 52714, events 19
+12:24:14.815 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 54585 processed, orders open 0, positions open 0, data 53989, events 19
+12:25:14.813 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 55892 processed, orders open 0, positions open 0, data 55282, events 19
+12:26:00.001 info: Bytex.Core.Engines.OrderCoordinator[0] OrderSubmitted(O-20261226-122600-001-001-5)
+12:26:00.001 info: Bytex.Core.Engines.OrderCoordinator[0] OrderAccepted(O-20261226-122600-001-001-5)
+12:26:00.001 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-122600-001-001-5, Buy 0.010000 @ 49271.8, commission=0.98543600 USDT, Taker)
+12:26:00.001 info: Bytex.Examples.Strategies.EmaCross[0] Filled Buy 0.010000 @ 49271.8 (Taker)
+12:26:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 57145 processed, orders open 0, positions open 1, data 56521, events 24
+12:27:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 58435 processed, orders open 0, positions open 1, data 57797, events 24
+12:28:14.813 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 59701 processed, orders open 0, positions open 1, data 59049, events 24
+12:29:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 60975 processed, orders open 0, positions open 1, data 60309, events 24
+12:30:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 62204 processed, orders open 0, positions open 1, data 61524, events 24
+12:31:14.813 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 63511 processed, orders open 0, positions open 1, data 62817, events 24
+12:32:00.003 info: Bytex.Core.Engines.OrderCoordinator[0] OrderSubmitted(O-20261226-123200-001-001-6)
+12:32:00.003 info: Bytex.Core.Engines.OrderCoordinator[0] OrderAccepted(O-20261226-123200-001-001-6)
+12:32:00.003 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-123200-001-001-6, Sell 0.010000 @ 49254.1, commission=0.98508200 USDT, Taker)
+12:32:00.003 info: Bytex.Examples.Strategies.EmaCross[0] Filled Sell 0.010000 @ 49254.1 (Taker)
+12:32:14.816 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 64843 processed, orders open 0, positions open 0, data 64135, events 28
+12:33:14.815 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 66105 processed, orders open 0, positions open 0, data 65383, events 28
+12:34:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 67362 processed, orders open 0, positions open 0, data 66626, events 28
+12:35:00.003 info: Bytex.Core.Engines.OrderCoordinator[0] OrderSubmitted(O-20261226-123500-001-001-7)
+12:35:00.003 info: Bytex.Core.Engines.OrderCoordinator[0] OrderAccepted(O-20261226-123500-001-001-7)
+12:35:00.009 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-123500-001-001-7, Buy 0.010000 @ 49268.8, commission=0.98537600 USDT, Taker)
+12:35:00.009 info: Bytex.Examples.Strategies.EmaCross[0] Filled Buy 0.010000 @ 49268.8 (Taker)
+12:35:14.818 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 68608 processed, orders open 0, positions open 1, data 67858, events 33
+12:36:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 69839 processed, orders open 0, positions open 1, data 69075, events 33
+12:37:00.003 info: Bytex.Core.Engines.OrderCoordinator[0] OrderSubmitted(O-20261226-123700-001-001-8)
+12:37:00.003 info: Bytex.Core.Engines.OrderCoordinator[0] OrderAccepted(O-20261226-123700-001-001-8)
+12:37:00.003 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-123700-001-001-8, Sell 0.010000 @ 49239.9, commission=0.98479800 USDT, Taker)
+12:37:00.003 info: Bytex.Examples.Strategies.EmaCross[0] Filled Sell 0.010000 @ 49239.9 (Taker)
+12:37:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 71136 processed, orders open 0, positions open 0, data 70358, events 37
+12:38:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 72387 processed, orders open 0, positions open 0, data 71595, events 37
+12:39:14.817 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 73644 processed, orders open 0, positions open 0, data 72838, events 37
+12:40:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 74903 processed, orders open 0, positions open 0, data 74083, events 37
+12:41:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 76147 processed, orders open 0, positions open 0, data 75313, events 37
+12:41:59.999 info: Bytex.Core.Engines.OrderCoordinator[0] OrderSubmitted(O-20261226-124159-001-001-9)
+12:41:59.999 info: Bytex.Core.Engines.OrderCoordinator[0] OrderAccepted(O-20261226-124159-001-001-9)
+12:42:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-124159-001-001-9, Buy 0.010000 @ 49271.0, commission=0.98542000 USDT, Taker)
+12:42:00.000 info: Bytex.Examples.Strategies.EmaCross[0] Filled Buy 0.010000 @ 49271.0 (Taker)
+12:42:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 77452 processed, orders open 0, positions open 1, data 76604, events 42
+12:43:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 78705 processed, orders open 0, positions open 1, data 77843, events 42
+12:44:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 79947 processed, orders open 0, positions open 1, data 79071, events 42
+12:45:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 81204 processed, orders open 0, positions open 1, data 80314, events 42
+12:46:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderSubmitted(O-20261226-124600-001-001-10)
+12:46:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderAccepted(O-20261226-124600-001-001-10)
+12:46:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-124600-001-001-10, Sell 0.010000 @ 49240.3, commission=0.98480600 USDT, Taker)
+12:46:00.000 info: Bytex.Examples.Strategies.EmaCross[0] Filled Sell 0.010000 @ 49240.3 (Taker)
+12:46:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 82448 processed, orders open 0, positions open 0, data 81544, events 46
+12:47:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderSubmitted(O-20261226-124700-001-001-11)
+12:47:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderAccepted(O-20261226-124700-001-001-11)
+12:47:00.001 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-124700-001-001-11, Buy 0.010000 @ 49273.4, commission=0.98546800 USDT, Taker)
+12:47:00.001 info: Bytex.Examples.Strategies.EmaCross[0] Filled Buy 0.010000 @ 49273.4 (Taker)
+12:47:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 83741 processed, orders open 0, positions open 1, data 82823, events 51
+12:48:14.813 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 85015 processed, orders open 0, positions open 1, data 84083, events 51
+12:49:14.813 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 86271 processed, orders open 0, positions open 1, data 85325, events 51
+12:50:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderSubmitted(O-20261226-124959-001-001-12)
+12:50:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderAccepted(O-20261226-124959-001-001-12)
+12:50:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-124959-001-001-12, Sell 0.010000 @ 49235.7, commission=0.98471400 USDT, Taker)
+12:50:00.000 info: Bytex.Examples.Strategies.EmaCross[0] Filled Sell 0.010000 @ 49235.7 (Taker)
+12:50:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 87527 processed, orders open 0, positions open 0, data 86567, events 55
+12:51:14.813 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 88777 processed, orders open 0, positions open 0, data 87803, events 55
+12:52:14.813 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 90034 processed, orders open 0, positions open 0, data 89046, events 55
+12:53:14.813 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 91276 processed, orders open 0, positions open 0, data 90274, events 55
+12:54:14.816 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 92522 processed, orders open 0, positions open 0, data 91506, events 55
+12:55:00.003 info: Bytex.Core.Engines.OrderCoordinator[0] OrderSubmitted(O-20261226-125500-001-001-13)
+12:55:00.003 info: Bytex.Core.Engines.OrderCoordinator[0] OrderAccepted(O-20261226-125500-001-001-13)
+12:55:00.003 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-125500-001-001-13, Buy 0.010000 @ 49272.3, commission=0.98544600 USDT, Taker)
+12:55:00.003 info: Bytex.Examples.Strategies.EmaCross[0] Filled Buy 0.010000 @ 49272.3 (Taker)
+12:55:14.819 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 93776 processed, orders open 0, positions open 1, data 92746, events 60
+12:56:14.817 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 95051 processed, orders open 0, positions open 1, data 94007, events 60
+12:57:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 96292 processed, orders open 0, positions open 1, data 95234, events 60
+12:58:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 97552 processed, orders open 0, positions open 1, data 96480, events 60
+12:59:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 98832 processed, orders open 0, positions open 1, data 97746, events 60
+13:00:00.001 info: Bytex.Core.Engines.OrderCoordinator[0] OrderSubmitted(O-20261226-130000-001-001-14)
+13:00:00.001 info: Bytex.Core.Engines.OrderCoordinator[0] OrderAccepted(O-20261226-130000-001-001-14)
+13:00:00.001 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-130000-001-001-14, Sell 0.010000 @ 49253.5, commission=0.98507000 USDT, Taker)
+13:00:00.001 info: Bytex.Examples.Strategies.EmaCross[0] Filled Sell 0.010000 @ 49253.5 (Taker)
+13:00:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 100073 processed, orders open 0, positions open 0, data 98973, events 64
+13:01:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderSubmitted(O-20261226-130100-001-001-15)
+13:01:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderAccepted(O-20261226-130100-001-001-15)
+13:01:00.001 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-130100-001-001-15, Buy 0.010000 @ 49259.7, commission=0.98519400 USDT, Taker)
+13:01:00.001 info: Bytex.Examples.Strategies.EmaCross[0] Filled Buy 0.010000 @ 49259.7 (Taker)
+13:01:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 101338 processed, orders open 0, positions open 1, data 100224, events 69
+13:02:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 102717 processed, orders open 0, positions open 1, data 101589, events 69
+13:03:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 103991 processed, orders open 0, positions open 1, data 102849, events 69
+13:04:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 105275 processed, orders open 0, positions open 1, data 104119, events 69
+13:05:14.813 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 106524 processed, orders open 0, positions open 1, data 105354, events 69
+13:06:14.813 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 107790 processed, orders open 0, positions open 1, data 106606, events 69
+13:07:14.815 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 109095 processed, orders open 0, positions open 1, data 107897, events 69
+13:08:14.815 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 110502 processed, orders open 0, positions open 1, data 109290, events 69
+13:09:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 111826 processed, orders open 0, positions open 1, data 110600, events 69
+13:10:14.813 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 113135 processed, orders open 0, positions open 1, data 111895, events 69
+13:11:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 114513 processed, orders open 0, positions open 1, data 113259, events 69
+13:12:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 115821 processed, orders open 0, positions open 1, data 114553, events 69
+13:13:14.813 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 117124 processed, orders open 0, positions open 1, data 115842, events 69
+13:14:14.813 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 118434 processed, orders open 0, positions open 1, data 117138, events 69
+13:15:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 119752 processed, orders open 0, positions open 1, data 118442, events 69
+13:16:14.817 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 121093 processed, orders open 0, positions open 1, data 119769, events 69
+13:17:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 122409 processed, orders open 0, positions open 1, data 121071, events 69
+13:18:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 123714 processed, orders open 0, positions open 1, data 122362, events 69
+13:19:14.819 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 124983 processed, orders open 0, positions open 1, data 123617, events 69
+13:20:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 126268 processed, orders open 0, positions open 1, data 124888, events 69
+13:21:14.813 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 127550 processed, orders open 0, positions open 1, data 126156, events 69
+13:22:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 128942 processed, orders open 0, positions open 1, data 127534, events 69
+13:23:14.813 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 130200 processed, orders open 0, positions open 1, data 128778, events 69
+13:24:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 131486 processed, orders open 0, positions open 1, data 130050, events 69
+13:25:14.813 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 132773 processed, orders open 0, positions open 1, data 131323, events 69
+13:26:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderSubmitted(O-20261226-132600-001-001-16)
+13:26:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderAccepted(O-20261226-132600-001-001-16)
+13:26:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-132600-001-001-16, Sell 0.010000 @ 49367.1, commission=0.98734200 USDT, Taker)
+13:26:00.000 info: Bytex.Examples.Strategies.EmaCross[0] Filled Sell 0.010000 @ 49367.1 (Taker)
+13:26:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 134037 processed, orders open 0, positions open 0, data 132573, events 73
+13:27:14.813 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 135314 processed, orders open 0, positions open 0, data 133836, events 73
+13:28:14.813 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 136615 processed, orders open 0, positions open 0, data 135123, events 73
+13:29:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 137874 processed, orders open 0, positions open 0, data 136368, events 73
+13:30:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 139187 processed, orders open 0, positions open 0, data 137667, events 73
+13:31:14.813 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 140510 processed, orders open 0, positions open 0, data 138976, events 73
+13:32:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 141874 processed, orders open 0, positions open 0, data 140326, events 73
+13:32:59.999 info: Bytex.Core.Engines.OrderCoordinator[0] OrderSubmitted(O-20261226-133259-001-001-17)
+13:32:59.999 info: Bytex.Core.Engines.OrderCoordinator[0] OrderAccepted(O-20261226-133259-001-001-17)
+13:32:59.999 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-133259-001-001-17, Buy 0.009461 @ 49445.3, commission=0.93560397 USDT, Taker)
+13:32:59.999 info: Bytex.Examples.Strategies.EmaCross[0] Filled Buy 0.009461 @ 49445.3 (Taker)
+13:33:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-133259-001-001-17, Buy 0.000200 @ 49446.8, commission=0.01977872 USDT, Taker)
+13:33:00.001 info: Bytex.Examples.Strategies.EmaCross[0] Filled Buy 0.000200 @ 49446.8 (Taker)
+13:33:00.001 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-133259-001-001-17, Buy 0.000339 @ 49447.4, commission=0.03352534 USDT, Taker)
+13:33:00.001 info: Bytex.Examples.Strategies.EmaCross[0] Filled Buy 0.000339 @ 49447.4 (Taker)
+13:33:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 143258 processed, orders open 0, positions open 1, data 141696, events 82
+13:34:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 144537 processed, orders open 0, positions open 1, data 142961, events 82
+13:35:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 145847 processed, orders open 0, positions open 1, data 144257, events 82
+13:36:14.813 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 147115 processed, orders open 0, positions open 1, data 145511, events 82
+13:37:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 148434 processed, orders open 0, positions open 1, data 146816, events 82
+13:38:14.813 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 149680 processed, orders open 0, positions open 1, data 148048, events 82
+13:39:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 150977 processed, orders open 0, positions open 1, data 149331, events 82
+13:40:14.812 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 152254 processed, orders open 0, positions open 1, data 150594, events 82
+13:41:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderSubmitted(O-20261226-134100-001-001-18)
+13:41:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderAccepted(O-20261226-134100-001-001-18)
+13:41:00.001 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-134100-001-001-18, Sell 0.010000 @ 49372.4, commission=0.98744800 USDT, Taker)
+13:41:00.001 info: Bytex.Examples.Strategies.EmaCross[0] Filled Sell 0.010000 @ 49372.4 (Taker)
+13:41:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 153530 processed, orders open 0, positions open 0, data 151856, events 86
+13:42:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 154819 processed, orders open 0, positions open 0, data 153131, events 86
+13:43:14.813 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 156114 processed, orders open 0, positions open 0, data 154412, events 86
+13:44:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 157429 processed, orders open 0, positions open 0, data 155713, events 86
+13:45:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 158715 processed, orders open 0, positions open 0, data 156985, events 86
+13:46:14.813 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 160149 processed, orders open 0, positions open 0, data 158405, events 86
+13:47:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 161575 processed, orders open 0, positions open 0, data 159817, events 86
+13:48:14.813 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 162833 processed, orders open 0, positions open 0, data 161061, events 86
+13:49:14.813 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 164090 processed, orders open 0, positions open 0, data 162304, events 86
+13:50:14.816 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 165355 processed, orders open 0, positions open 0, data 163555, events 86
+13:51:00.001 info: Bytex.Core.Engines.OrderCoordinator[0] OrderSubmitted(O-20261226-135059-001-001-19)
+13:51:00.001 info: Bytex.Core.Engines.OrderCoordinator[0] OrderAccepted(O-20261226-135059-001-001-19)
+13:51:00.001 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-135059-001-001-19, Buy 0.010000 @ 49374.0, commission=0.98748000 USDT, Taker)
+13:51:00.001 info: Bytex.Examples.Strategies.EmaCross[0] Filled Buy 0.010000 @ 49374.0 (Taker)
+13:51:14.816 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 166632 processed, orders open 0, positions open 1, data 164818, events 91
+13:52:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 167906 processed, orders open 0, positions open 1, data 166078, events 91
+13:53:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 169188 processed, orders open 0, positions open 1, data 167346, events 91
+13:54:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 170452 processed, orders open 0, positions open 1, data 168596, events 91
+13:55:14.816 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 171941 processed, orders open 0, positions open 1, data 170071, events 91
+13:56:14.813 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 173243 processed, orders open 0, positions open 1, data 171359, events 91
+13:57:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 174514 processed, orders open 0, positions open 1, data 172616, events 91
+13:58:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 175776 processed, orders open 0, positions open 1, data 173864, events 91
+13:59:14.813 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 177037 processed, orders open 0, positions open 1, data 175111, events 91
+14:00:14.813 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 178330 processed, orders open 0, positions open 1, data 176390, events 91
+14:01:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 179646 processed, orders open 0, positions open 1, data 177692, events 91
+14:02:14.816 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 181057 processed, orders open 0, positions open 1, data 179089, events 91
+14:03:14.817 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 182442 processed, orders open 0, positions open 1, data 180460, events 91
+14:04:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 183859 processed, orders open 0, positions open 1, data 181863, events 91
+14:05:14.812 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 185383 processed, orders open 0, positions open 1, data 183373, events 91
+14:06:14.815 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 186760 processed, orders open 0, positions open 1, data 184736, events 91
+14:07:14.816 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 188115 processed, orders open 0, positions open 1, data 186077, events 91
+14:08:14.813 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 189410 processed, orders open 0, positions open 1, data 187358, events 91
+14:09:14.813 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 190718 processed, orders open 0, positions open 1, data 188652, events 91
+14:10:14.815 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 192007 processed, orders open 0, positions open 1, data 189927, events 91
+14:11:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderSubmitted(O-20261226-141059-001-001-20)
+14:11:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderAccepted(O-20261226-141059-001-001-20)
+14:11:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-141059-001-001-20, Sell 0.010000 @ 49429.5, commission=0.98859000 USDT, Taker)
+14:11:00.000 info: Bytex.Examples.Strategies.EmaCross[0] Filled Sell 0.010000 @ 49429.5 (Taker)
+14:11:14.815 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 193306 processed, orders open 0, positions open 0, data 191212, events 95
+14:12:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 194655 processed, orders open 0, positions open 0, data 192547, events 95
+14:13:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 195944 processed, orders open 0, positions open 0, data 193822, events 95
+14:14:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 197200 processed, orders open 0, positions open 0, data 195064, events 95
+14:15:14.812 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 198487 processed, orders open 0, positions open 0, data 196337, events 95
+14:16:14.815 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 199757 processed, orders open 0, positions open 0, data 197593, events 95
+14:17:14.812 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 201082 processed, orders open 0, positions open 0, data 198904, events 95
+14:18:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 202392 processed, orders open 0, positions open 0, data 200200, events 95
+14:19:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 203737 processed, orders open 0, positions open 0, data 201531, events 95
+14:20:14.816 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 205012 processed, orders open 0, positions open 0, data 202792, events 95
+14:21:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 206292 processed, orders open 0, positions open 0, data 204058, events 95
+14:22:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 207549 processed, orders open 0, positions open 0, data 205301, events 95
+14:23:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 208826 processed, orders open 0, positions open 0, data 206564, events 95
+14:24:14.815 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 210074 processed, orders open 0, positions open 0, data 207798, events 95
+14:25:14.813 info: Bytex.Live.TradingNode[0] Heartbeat: queue 2 pending / 211378 processed, orders open 0, positions open 0, data 209088, events 95
+14:26:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 212640 processed, orders open 0, positions open 0, data 210336, events 95
+14:27:14.813 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 213924 processed, orders open 0, positions open 0, data 211606, events 95
+14:28:14.813 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 215193 processed, orders open 0, positions open 0, data 212861, events 95
+14:29:14.812 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 216450 processed, orders open 0, positions open 0, data 214104, events 95
+14:30:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 217726 processed, orders open 0, positions open 0, data 215366, events 95
+14:31:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 218966 processed, orders open 0, positions open 0, data 216592, events 95
+14:32:14.813 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 220283 processed, orders open 0, positions open 0, data 217895, events 95
+14:33:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 221565 processed, orders open 0, positions open 0, data 219163, events 95
+14:34:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 222841 processed, orders open 0, positions open 0, data 220425, events 95
+14:35:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 224122 processed, orders open 0, positions open 0, data 221692, events 95
+14:36:14.813 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 225384 processed, orders open 0, positions open 0, data 222940, events 95
+14:36:59.999 info: Bytex.Core.Engines.OrderCoordinator[0] OrderSubmitted(O-20261226-143659-001-001-21)
+14:37:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderAccepted(O-20261226-143659-001-001-21)
+14:37:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-143659-001-001-21, Buy 0.000261 @ 49387.3, commission=0.02578017 USDT, Taker)
+14:37:00.000 info: Bytex.Examples.Strategies.EmaCross[0] Filled Buy 0.000261 @ 49387.3 (Taker)
+14:37:00.000 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-143659-001-001-21, Buy 0.000200 @ 49388.8, commission=0.01975552 USDT, Taker)
+14:37:00.000 info: Bytex.Examples.Strategies.EmaCross[0] Filled Buy 0.000200 @ 49388.8 (Taker)
+14:37:00.001 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-143659-001-001-21, Buy 0.000298 @ 49389.3, commission=0.02943602 USDT, Taker)
+14:37:00.001 info: Bytex.Examples.Strategies.EmaCross[0] Filled Buy 0.000298 @ 49389.3 (Taker)
+14:37:00.001 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-143659-001-001-21, Buy 0.000200 @ 49390.3, commission=0.01975612 USDT, Taker)
+14:37:00.001 info: Bytex.Examples.Strategies.EmaCross[0] Filled Buy 0.000200 @ 49390.3 (Taker)
+14:37:00.001 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-143659-001-001-21, Buy 0.000200 @ 49391.9, commission=0.01975676 USDT, Taker)
+14:37:00.001 info: Bytex.Examples.Strategies.EmaCross[0] Filled Buy 0.000200 @ 49391.9 (Taker)
+14:37:00.001 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-143659-001-001-21, Buy 0.000200 @ 49393.4, commission=0.01975736 USDT, Taker)
+14:37:00.001 info: Bytex.Examples.Strategies.EmaCross[0] Filled Buy 0.000200 @ 49393.4 (Taker)
+14:37:00.001 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-143659-001-001-21, Buy 0.008641 @ 49393.7, commission=0.85362192 USDT, Taker)
+14:37:00.001 info: Bytex.Examples.Strategies.EmaCross[0] Filled Buy 0.008641 @ 49393.7 (Taker)
+14:37:14.814 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 226651 processed, orders open 0, positions open 1, data 224193, events 112
+14:38:14.813 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 227947 processed, orders open 0, positions open 1, data 225475, events 112
+14:39:14.813 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 229300 processed, orders open 0, positions open 1, data 226814, events 112
+14:40:14.815 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 230579 processed, orders open 0, positions open 1, data 228079, events 112
+14:41:14.815 info: Bytex.Live.TradingNode[0] Heartbeat: queue 0 pending / 231835 processed, orders open 0, positions open 1, data 229321, events 112
+14:42:12.455 info: Bytex.Live.TradingNode[0] Stopping trading node SANDBOX-001
+14:42:14.463 info: Bytex.Core.TradingRuntime.TradingRuntime[0] Stopping tradingRuntime SANDBOX-001
+14:42:14.469 info: Bytex.Core.Engines.OrderCoordinator[0] OrderSubmitted(O-20261226-144214-001-001-22)
+14:42:14.469 info: Bytex.Core.Engines.OrderCoordinator[0] OrderAccepted(O-20261226-144214-001-001-22)
+14:42:14.469 info: Bytex.Core.Engines.OrderCoordinator[0] OrderFilled(O-20261226-144214-001-001-22, Sell 0.010000 @ 49410.4, commission=0.98820800 USDT, Taker)
+14:42:14.474 info: Bytex.Core.TradingRuntime.TradingRuntime[0] TradingRuntime SANDBOX-001 stopped
+14:42:14.483 warn: Bytex.Core.Engines.OrderCoordinator[0] Execution client GATE-SANDBOX disconnected: disconnect requested
+14:42:14.530 warn: Bytex.Core.Engines.MarketDataService[0] Data client GATE disconnected: disconnect requested
+14:42:14.531 info: Bytex.Live.TradingNode[0] Trading node SANDBOX-001 stopped

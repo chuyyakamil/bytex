@@ -1,0 +1,3 @@
+{ "providerId": "bytex.importable", "name": "BarObserverPlugin.BarObserver",
+  "payload": { "strategyId": "BarObserver-001", "marketKey": "bx-market:v2/GATE/BTC_USDT",
+    "candleSeries": "bx-candle:v2/GATE/BTC_USDT/minute/1/last/computed" } }
